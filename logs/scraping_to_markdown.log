@@ -1,0 +1,564 @@
+2025-10-13 12:24:20,015 - INFO - Estructura de directorios creada en: colombina_content
+2025-10-13 12:24:20,016 - INFO - Iniciando proceso de scraping a Markdown...
+2025-10-13 12:24:20,018 - INFO - Links cargados desde: colombina_links_categorized.json
+2025-10-13 12:24:20,019 - INFO - Total de links: 294
+2025-10-13 12:24:20,020 - INFO - Procesando categoría: productos (199 URLs)
+2025-10-13 12:24:20,020 - INFO - [productos] Procesando 1/5: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 12:24:20,021 - INFO - Scraping: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 12:24:22,994 - INFO - [productos] Procesando 2/5: https://colombina.com/co-es/product/brand/la-constancia
+2025-10-13 12:24:22,995 - INFO - Scraping: https://colombina.com/co-es/product/brand/la-constancia
+2025-10-13 12:24:25,446 - INFO - [productos] Procesando 3/5: https://colombina.com/co-es/product/brand/snow-mint
+2025-10-13 12:24:25,446 - INFO - Scraping: https://colombina.com/co-es/product/brand/snow-mint
+2025-10-13 12:24:27,886 - INFO - [productos] Procesando 4/5: https://colombina.com/co-es/product/brand/mordisquetas
+2025-10-13 12:24:27,887 - INFO - Scraping: https://colombina.com/co-es/product/brand/mordisquetas
+2025-10-13 12:24:30,306 - INFO - [productos] Procesando 5/5: https://colombina.com/co-es/product/brand/tentazione
+2025-10-13 12:24:30,307 - INFO - Scraping: https://colombina.com/co-es/product/brand/tentazione
+2025-10-13 12:24:32,836 - INFO - Categoría productos completada: 5/5 exitosos
+2025-10-13 12:24:32,837 - INFO - No hay URLs en la categoría: categorias
+2025-10-13 12:24:32,837 - INFO - Procesando categoría: institucional (12 URLs)
+2025-10-13 12:24:32,837 - INFO - [institucional] Procesando 1/5: https://colombina.com/co-es/quienes-somos/plantas-de-produccion
+2025-10-13 12:24:32,838 - INFO - Scraping: https://colombina.com/co-es/quienes-somos/plantas-de-produccion
+2025-10-13 12:24:35,193 - INFO - [institucional] Procesando 2/5: https://colombina.com/co-es/quienes-somos/historia
+2025-10-13 12:24:35,194 - INFO - Scraping: https://colombina.com/co-es/quienes-somos/historia
+2025-10-13 12:24:37,553 - INFO - [institucional] Procesando 3/5: https://colombina.com/co-es/contactanos/trabaja-con-nosotros
+2025-10-13 12:24:37,554 - INFO - Scraping: https://colombina.com/co-es/contactanos/trabaja-con-nosotros
+2025-10-13 12:24:39,975 - INFO - [institucional] Procesando 4/5: https://colombina.com/co-es/quienes-somos/plantas-de-produccion
+2025-10-13 12:24:41,976 - INFO - [institucional] Procesando 5/5: https://colombina.com/co-es/quienes-somos
+2025-10-13 12:24:41,976 - INFO - Scraping: https://colombina.com/co-es/quienes-somos
+2025-10-13 12:24:44,332 - INFO - Categoría institucional completada: 4/5 exitosos
+2025-10-13 12:24:44,332 - INFO - Procesando categoría: noticias (8 URLs)
+2025-10-13 12:24:44,333 - INFO - [noticias] Procesando 1/5: https://colombina.com/co-es/blog/detail/283/el-amor-prohibido-mas-esperado-colombina-y-ramo-lanzan-el-helado-de-chocoramo
+2025-10-13 12:24:44,334 - INFO - Scraping: https://colombina.com/co-es/blog/detail/283/el-amor-prohibido-mas-esperado-colombina-y-ramo-lanzan-el-helado-de-chocoramo
+2025-10-13 12:24:49,351 - INFO - [noticias] Procesando 2/5: https://colombina.com/co-es/blog/detail/281/coffee-delight-reta-al-campeon-mundial-de-baristas-a-preparar-un-cappuccino-en-formato-miniatura
+2025-10-13 12:24:49,351 - INFO - Scraping: https://colombina.com/co-es/blog/detail/281/coffee-delight-reta-al-campeon-mundial-de-baristas-a-preparar-un-cappuccino-en-formato-miniatura
+2025-10-13 12:24:51,795 - INFO - [noticias] Procesando 3/5: https://colombina.com/co-es/blog/detail/285/que-pasa-cuando-la-chupeta-con-chicle-mas-famosa-y-la-gaseosa-mas-querida-de-colombia-se-cruzan
+2025-10-13 12:24:51,796 - INFO - Scraping: https://colombina.com/co-es/blog/detail/285/que-pasa-cuando-la-chupeta-con-chicle-mas-famosa-y-la-gaseosa-mas-querida-de-colombia-se-cruzan
+2025-10-13 12:24:54,168 - INFO - [noticias] Procesando 4/5: https://colombina.com/blog
+2025-10-13 12:24:54,169 - INFO - Scraping: https://colombina.com/blog
+2025-10-13 12:24:56,783 - INFO - [noticias] Procesando 5/5: https://colombina.com/co-es/blog/detail/277/colombina-y-tajin-presentan-nuevo-remix-bon-bon-bum-x-tajin-la-fusion-que-internet-hizo-realidad
+2025-10-13 12:24:56,784 - INFO - Scraping: https://colombina.com/co-es/blog/detail/277/colombina-y-tajin-presentan-nuevo-remix-bon-bon-bum-x-tajin-la-fusion-que-internet-hizo-realidad
+2025-10-13 12:24:59,134 - INFO - Categoría noticias completada: 5/5 exitosos
+2025-10-13 12:24:59,136 - INFO - Procesando categoría: contacto (3 URLs)
+2025-10-13 12:24:59,137 - INFO - [contacto] Procesando 1/2: https://colombina.com/co-es/contactanos
+2025-10-13 12:24:59,137 - INFO - Scraping: https://colombina.com/co-es/contactanos
+2025-10-13 12:25:01,523 - INFO - [contacto] Procesando 2/2: https://colombina.com/co-es/contactanos
+2025-10-13 12:25:03,524 - INFO - Categoría contacto completada: 1/2 exitosos
+2025-10-13 12:25:03,525 - INFO - Procesando categoría: otros (64 URLs)
+2025-10-13 12:25:03,525 - INFO - [otros] Procesando 1/2: https://colombina.com/co-es
+2025-10-13 12:25:03,525 - INFO - Scraping: https://colombina.com/co-es
+2025-10-13 12:25:05,959 - INFO - [otros] Procesando 2/2: https://colombina.com/co-es/linea-etica
+2025-10-13 12:25:05,959 - INFO - Scraping: https://colombina.com/co-es/linea-etica
+2025-10-13 12:25:08,199 - INFO - Categoría otros completada: 2/2 exitosos
+2025-10-13 12:25:08,208 - INFO - Reporte guardado en: colombina_content/SCRAPING_REPORT.md
+2025-10-13 12:25:08,209 - INFO - Proceso de scraping completado!
+2025-10-13 12:28:19,590 - INFO - Estructura de directorios creada en: colombina_content
+2025-10-13 12:28:19,590 - INFO - Iniciando proceso de scraping a Markdown...
+2025-10-13 12:28:19,591 - INFO - Links cargados desde: colombina_links_categorized.json
+2025-10-13 12:28:19,591 - INFO - Total de links: 294
+2025-10-13 12:28:19,591 - INFO - Procesando categoría: productos (199 URLs)
+2025-10-13 12:28:19,591 - INFO - [productos] Procesando 1/5: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 12:28:19,591 - INFO - Scraping: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 12:28:22,392 - INFO - [productos] Procesando 2/5: https://colombina.com/co-es/product/brand/la-constancia
+2025-10-13 12:28:22,393 - INFO - Scraping: https://colombina.com/co-es/product/brand/la-constancia
+2025-10-13 12:28:24,838 - INFO - [productos] Procesando 3/5: https://colombina.com/co-es/product/brand/snow-mint
+2025-10-13 12:28:24,839 - INFO - Scraping: https://colombina.com/co-es/product/brand/snow-mint
+2025-10-13 12:28:27,239 - INFO - [productos] Procesando 4/5: https://colombina.com/co-es/product/brand/mordisquetas
+2025-10-13 12:28:27,240 - INFO - Scraping: https://colombina.com/co-es/product/brand/mordisquetas
+2025-10-13 12:28:29,661 - INFO - [productos] Procesando 5/5: https://colombina.com/co-es/product/brand/tentazione
+2025-10-13 12:28:29,661 - INFO - Scraping: https://colombina.com/co-es/product/brand/tentazione
+2025-10-13 12:28:32,082 - INFO - Categoría productos completada: 5/5 exitosos
+2025-10-13 12:28:32,083 - INFO - No hay URLs en la categoría: categorias
+2025-10-13 12:28:32,083 - INFO - Procesando categoría: institucional (12 URLs)
+2025-10-13 12:28:32,083 - INFO - [institucional] Procesando 1/5: https://colombina.com/co-es/quienes-somos/plantas-de-produccion
+2025-10-13 12:28:32,083 - INFO - Scraping: https://colombina.com/co-es/quienes-somos/plantas-de-produccion
+2025-10-13 12:28:34,414 - INFO - [institucional] Procesando 2/5: https://colombina.com/co-es/quienes-somos/historia
+2025-10-13 12:28:34,415 - INFO - Scraping: https://colombina.com/co-es/quienes-somos/historia
+2025-10-13 12:28:36,746 - INFO - [institucional] Procesando 3/5: https://colombina.com/co-es/contactanos/trabaja-con-nosotros
+2025-10-13 12:28:36,746 - INFO - Scraping: https://colombina.com/co-es/contactanos/trabaja-con-nosotros
+2025-10-13 12:28:39,096 - INFO - [institucional] Procesando 4/5: https://colombina.com/co-es/quienes-somos/plantas-de-produccion
+2025-10-13 12:28:41,097 - INFO - [institucional] Procesando 5/5: https://colombina.com/co-es/quienes-somos
+2025-10-13 12:28:41,098 - INFO - Scraping: https://colombina.com/co-es/quienes-somos
+2025-10-13 12:28:43,488 - INFO - Categoría institucional completada: 4/5 exitosos
+2025-10-13 12:28:43,488 - INFO - Procesando categoría: noticias (8 URLs)
+2025-10-13 12:28:43,489 - INFO - [noticias] Procesando 1/5: https://colombina.com/co-es/blog/detail/283/el-amor-prohibido-mas-esperado-colombina-y-ramo-lanzan-el-helado-de-chocoramo
+2025-10-13 12:28:43,489 - INFO - Scraping: https://colombina.com/co-es/blog/detail/283/el-amor-prohibido-mas-esperado-colombina-y-ramo-lanzan-el-helado-de-chocoramo
+2025-10-13 12:28:45,842 - INFO - [noticias] Procesando 2/5: https://colombina.com/co-es/blog/detail/281/coffee-delight-reta-al-campeon-mundial-de-baristas-a-preparar-un-cappuccino-en-formato-miniatura
+2025-10-13 12:28:45,843 - INFO - Scraping: https://colombina.com/co-es/blog/detail/281/coffee-delight-reta-al-campeon-mundial-de-baristas-a-preparar-un-cappuccino-en-formato-miniatura
+2025-10-13 12:28:48,196 - INFO - [noticias] Procesando 3/5: https://colombina.com/co-es/blog/detail/285/que-pasa-cuando-la-chupeta-con-chicle-mas-famosa-y-la-gaseosa-mas-querida-de-colombia-se-cruzan
+2025-10-13 12:28:48,197 - INFO - Scraping: https://colombina.com/co-es/blog/detail/285/que-pasa-cuando-la-chupeta-con-chicle-mas-famosa-y-la-gaseosa-mas-querida-de-colombia-se-cruzan
+2025-10-13 12:28:50,619 - INFO - [noticias] Procesando 4/5: https://colombina.com/blog
+2025-10-13 12:28:50,620 - INFO - Scraping: https://colombina.com/blog
+2025-10-13 12:28:53,080 - INFO - [noticias] Procesando 5/5: https://colombina.com/co-es/blog/detail/277/colombina-y-tajin-presentan-nuevo-remix-bon-bon-bum-x-tajin-la-fusion-que-internet-hizo-realidad
+2025-10-13 12:28:53,080 - INFO - Scraping: https://colombina.com/co-es/blog/detail/277/colombina-y-tajin-presentan-nuevo-remix-bon-bon-bum-x-tajin-la-fusion-que-internet-hizo-realidad
+2025-10-13 12:28:55,416 - INFO - Categoría noticias completada: 5/5 exitosos
+2025-10-13 12:28:55,416 - INFO - Procesando categoría: contacto (3 URLs)
+2025-10-13 12:28:55,416 - INFO - [contacto] Procesando 1/2: https://colombina.com/co-es/contactanos
+2025-10-13 12:28:55,417 - INFO - Scraping: https://colombina.com/co-es/contactanos
+2025-10-13 12:28:57,757 - INFO - [contacto] Procesando 2/2: https://colombina.com/co-es/contactanos
+2025-10-13 12:28:59,759 - INFO - Categoría contacto completada: 1/2 exitosos
+2025-10-13 12:28:59,760 - INFO - Procesando categoría: otros (64 URLs)
+2025-10-13 12:28:59,760 - INFO - [otros] Procesando 1/2: https://colombina.com/co-es
+2025-10-13 12:28:59,761 - INFO - Scraping: https://colombina.com/co-es
+2025-10-13 12:29:02,139 - INFO - [otros] Procesando 2/2: https://colombina.com/co-es/linea-etica
+2025-10-13 12:29:02,140 - INFO - Scraping: https://colombina.com/co-es/linea-etica
+2025-10-13 12:29:04,370 - INFO - Categoría otros completada: 2/2 exitosos
+2025-10-13 12:29:04,372 - INFO - Reporte guardado en: colombina_content/SCRAPING_REPORT.md
+2025-10-13 12:29:04,373 - INFO - Proceso de scraping completado!
+2025-10-13 13:05:45,274 - INFO - Estructura de directorios creada en: colombina_content
+2025-10-13 13:05:45,275 - INFO - Iniciando proceso de scraping a Markdown...
+2025-10-13 13:05:45,276 - INFO - Links cargados desde: colombina_links_categorized.json
+2025-10-13 13:05:45,276 - INFO - Total de links: 294
+2025-10-13 13:05:45,276 - INFO - Procesando categoría: productos (199 URLs)
+2025-10-13 13:05:45,276 - INFO - [productos] Procesando 1/199: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 13:05:45,277 - INFO - Scraping: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 13:05:47,231 - INFO - [productos] Procesando 2/199: https://colombina.com/co-es/product/brand/la-constancia
+2025-10-13 13:05:47,231 - INFO - Scraping: https://colombina.com/co-es/product/brand/la-constancia
+2025-10-13 13:05:48,746 - INFO - [productos] Procesando 3/199: https://colombina.com/co-es/product/brand/snow-mint
+2025-10-13 13:05:48,747 - INFO - Scraping: https://colombina.com/co-es/product/brand/snow-mint
+2025-10-13 13:05:50,181 - INFO - [productos] Procesando 4/199: https://colombina.com/co-es/product/brand/mordisquetas
+2025-10-13 13:05:50,182 - INFO - Scraping: https://colombina.com/co-es/product/brand/mordisquetas
+2025-10-13 13:05:51,653 - INFO - [productos] Procesando 5/199: https://colombina.com/co-es/product/brand/tentazione
+2025-10-13 13:05:51,654 - INFO - Scraping: https://colombina.com/co-es/product/brand/tentazione
+2025-10-13 13:05:53,124 - INFO - [productos] Procesando 6/199: https://colombina.com/co-es/product/brand/maxilatto
+2025-10-13 13:05:53,125 - INFO - Scraping: https://colombina.com/co-es/product/brand/maxilatto
+2025-10-13 13:05:54,673 - INFO - [productos] Procesando 7/199: https://colombina.com/co-es/product/brand/ponky
+2025-10-13 13:05:54,674 - INFO - Scraping: https://colombina.com/co-es/product/brand/ponky
+2025-10-13 13:05:56,178 - INFO - [productos] Procesando 8/199: https://colombina.com/co-es/product/brand/piazza
+2025-10-13 13:05:56,178 - INFO - Scraping: https://colombina.com/co-es/product/brand/piazza
+2025-10-13 13:05:57,606 - INFO - [productos] Procesando 9/199: https://colombina.com/co-es/product/brand/robin-hood
+2025-10-13 13:05:57,607 - INFO - Scraping: https://colombina.com/co-es/product/brand/robin-hood
+2025-10-13 13:05:59,136 - INFO - [productos] Procesando 10/199: https://colombina.com/co-es/product/brand/xtime
+2025-10-13 13:05:59,136 - INFO - Scraping: https://colombina.com/co-es/product/brand/xtime
+2025-10-13 13:06:00,572 - INFO - [productos] Procesando 11/199: https://colombina.com/co-es/product/brand/max-coco
+2025-10-13 13:06:00,572 - INFO - Scraping: https://colombina.com/co-es/product/brand/max-coco
+2025-10-13 13:06:02,045 - INFO - [productos] Procesando 12/199: https://colombina.com/co-es/product/brand/mordisquetas
+2025-10-13 13:06:03,046 - INFO - [productos] Procesando 13/199: https://colombina.com/co-es/product/brand/cafe-buendia
+2025-10-13 13:06:03,047 - INFO - Scraping: https://colombina.com/co-es/product/brand/cafe-buendia
+2025-10-13 13:06:04,535 - INFO - [productos] Procesando 14/199: https://colombina.com/co-es/product/brand/max
+2025-10-13 13:06:04,536 - INFO - Scraping: https://colombina.com/co-es/product/brand/max
+2025-10-13 13:06:06,061 - INFO - [productos] Procesando 15/199: https://colombina.com/co-es/product/brand/maxilatto
+2025-10-13 13:06:07,062 - INFO - [productos] Procesando 16/199: https://colombina.com/co-es/product/brand/brinky
+2025-10-13 13:06:07,063 - INFO - Scraping: https://colombina.com/co-es/product/brand/brinky
+2025-10-13 13:06:08,517 - INFO - [productos] Procesando 17/199: https://colombina.com/co-es/product/brand/capri
+2025-10-13 13:06:08,517 - INFO - Scraping: https://colombina.com/co-es/product/brand/capri
+2025-10-13 13:06:10,002 - INFO - [productos] Procesando 18/199: https://colombina.com/co-es/product/brand/capri
+2025-10-13 13:06:11,004 - INFO - [productos] Procesando 19/199: https://colombina.com/co-es/product/brand/muuu
+2025-10-13 13:06:11,005 - INFO - Scraping: https://colombina.com/co-es/product/brand/muuu
+2025-10-13 13:06:12,440 - INFO - [productos] Procesando 20/199: https://colombina.com/co-es/product/brand/fruly
+2025-10-13 13:06:12,441 - INFO - Scraping: https://colombina.com/co-es/product/brand/fruly
+2025-10-13 13:06:14,016 - INFO - [productos] Procesando 21/199: https://colombina.com/co-es/product/brand/quimbaya
+2025-10-13 13:06:14,017 - INFO - Scraping: https://colombina.com/co-es/product/brand/quimbaya
+2025-10-13 13:06:15,456 - INFO - [productos] Procesando 22/199: https://colombina.com/co-es/product/brand/max-coco
+2025-10-13 13:06:16,457 - INFO - [productos] Procesando 23/199: https://colombina.com/co-es/product/brand/coffee-delight
+2025-10-13 13:06:16,457 - INFO - Scraping: https://colombina.com/co-es/product/brand/coffee-delight
+2025-10-13 13:06:17,907 - INFO - [productos] Procesando 24/199: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 13:06:17,908 - INFO - Scraping: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 13:06:19,362 - INFO - [productos] Procesando 25/199: https://colombina.com/co-es/product/brand/grissly
+2025-10-13 13:06:19,363 - INFO - Scraping: https://colombina.com/co-es/product/brand/grissly
+2025-10-13 13:06:20,821 - INFO - [productos] Procesando 26/199: https://colombina.com/co-es/product/brand/robin-hood
+2025-10-13 13:06:21,823 - INFO - [productos] Procesando 27/199: https://colombina.com/co-es/product/brand/ponky
+2025-10-13 13:06:22,825 - INFO - [productos] Procesando 28/199: https://colombina.com/co-es/product/brand/splot
+2025-10-13 13:06:22,825 - INFO - Scraping: https://colombina.com/co-es/product/brand/splot
+2025-10-13 13:06:24,306 - INFO - [productos] Procesando 29/199: https://colombina.com/co-es/product/brand/colombina-100
+2025-10-13 13:06:24,307 - INFO - Scraping: https://colombina.com/co-es/product/brand/colombina-100
+2025-10-13 13:06:25,906 - INFO - [productos] Procesando 30/199: https://colombina.com/co-es/product/brand/moments
+2025-10-13 13:06:25,909 - INFO - Scraping: https://colombina.com/co-es/product/brand/moments
+2025-10-13 13:06:27,420 - INFO - [productos] Procesando 31/199: https://colombina.com/co-es/product/brand/fruly
+2025-10-13 13:06:28,421 - INFO - [productos] Procesando 32/199: https://colombina.com/co-es/product/brand/bridge
+2025-10-13 13:06:28,421 - INFO - Scraping: https://colombina.com/co-es/product/brand/bridge
+2025-10-13 13:06:29,846 - INFO - [productos] Procesando 33/199: https://colombina.com/co-es/product/brand/cafe-buendia
+2025-10-13 13:06:30,847 - INFO - [productos] Procesando 34/199: https://colombina.com/co-es/product/brand/millows
+2025-10-13 13:06:30,847 - INFO - Scraping: https://colombina.com/co-es/product/brand/millows
+2025-10-13 13:06:32,327 - INFO - [productos] Procesando 35/199: https://colombina.com/product
+2025-10-13 13:06:32,328 - INFO - Scraping: https://colombina.com/product
+2025-10-13 13:06:33,928 - INFO - [productos] Procesando 36/199: https://colombina.com/co-es/product/brand/colombina-100
+2025-10-13 13:06:34,929 - INFO - [productos] Procesando 37/199: https://colombina.com/co-es/product/brand/menta-helada
+2025-10-13 13:06:34,930 - INFO - Scraping: https://colombina.com/co-es/product/brand/menta-helada
+2025-10-13 13:06:36,395 - INFO - [productos] Procesando 38/199: https://colombina.com/co-es/product/brand/snake
+2025-10-13 13:06:36,395 - INFO - Scraping: https://colombina.com/co-es/product/brand/snake
+2025-10-13 13:06:37,937 - INFO - [productos] Procesando 39/199: https://colombina.com/co-es/product/brand/kick-back
+2025-10-13 13:06:37,937 - INFO - Scraping: https://colombina.com/co-es/product/brand/kick-back
+2025-10-13 13:06:39,387 - INFO - [productos] Procesando 40/199: https://colombina.com/co-es/product/brand/max
+2025-10-13 13:06:40,388 - INFO - [productos] Procesando 41/199: https://colombina.com/co-es/product/brand/van-camps
+2025-10-13 13:06:40,389 - INFO - Scraping: https://colombina.com/co-es/product/brand/van-camps
+2025-10-13 13:06:41,855 - INFO - [productos] Procesando 42/199: https://colombina.com/co-es/product/brand/crakenas
+2025-10-13 13:06:41,856 - INFO - Scraping: https://colombina.com/co-es/product/brand/crakenas
+2025-10-13 13:06:43,320 - INFO - [productos] Procesando 43/199: https://colombina.com/co-es/product/brand/colombina
+2025-10-13 13:06:43,321 - INFO - Scraping: https://colombina.com/co-es/product/brand/colombina
+2025-10-13 13:06:44,775 - INFO - [productos] Procesando 44/199: https://colombina.com/co-es/product/brand/grissly
+2025-10-13 13:06:45,776 - INFO - [productos] Procesando 45/199: https://colombina.com/co-es/product/brand/tipitin
+2025-10-13 13:06:45,777 - INFO - Scraping: https://colombina.com/co-es/product/brand/tipitin
+2025-10-13 13:06:47,228 - INFO - [productos] Procesando 46/199: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 13:06:47,229 - INFO - Scraping: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 13:06:48,707 - INFO - [productos] Procesando 47/199: https://colombina.com/co-es/product/brand/crakenas
+2025-10-13 13:06:49,708 - INFO - [productos] Procesando 48/199: https://colombina.com/co-es/product/brand/amazon
+2025-10-13 13:06:49,709 - INFO - Scraping: https://colombina.com/co-es/product/brand/amazon
+2025-10-13 13:06:51,182 - INFO - [productos] Procesando 49/199: https://colombina.com/co-es/product/brand/bon-bon-bum
+2025-10-13 13:06:51,182 - INFO - Scraping: https://colombina.com/co-es/product/brand/bon-bon-bum
+2025-10-13 13:06:52,928 - INFO - [productos] Procesando 50/199: https://colombina.com/co-es/product
+2025-10-13 13:06:52,929 - INFO - Scraping: https://colombina.com/co-es/product
+2025-10-13 13:06:54,375 - INFO - [productos] Procesando 51/199: https://colombina.com/co-es/product/brand/tentazione
+2025-10-13 13:06:55,376 - INFO - [productos] Procesando 52/199: https://colombina.com/co-es/product/category/cafe
+2025-10-13 13:06:55,376 - INFO - Scraping: https://colombina.com/co-es/product/category/cafe
+2025-10-13 13:06:56,799 - INFO - [productos] Procesando 53/199: https://colombina.com/co-es/product/brand/colombina-100
+2025-10-13 13:06:57,801 - INFO - [productos] Procesando 54/199: https://colombina.com/co-es/product/brand/la-constancia
+2025-10-13 13:06:58,802 - INFO - [productos] Procesando 55/199: https://colombina.com/co-es/product/brand/amazon
+2025-10-13 13:06:59,802 - INFO - [productos] Procesando 56/199: https://colombina.com/co-es/product/brand/piazza
+2025-10-13 13:07:00,804 - INFO - [productos] Procesando 57/199: https://colombina.com/co-es/product/brand/coffee-delight
+2025-10-13 13:07:01,805 - INFO - [productos] Procesando 58/199: https://colombina.com/co-es/product/brand/pirulito
+2025-10-13 13:07:01,805 - INFO - Scraping: https://colombina.com/co-es/product/brand/pirulito
+2025-10-13 13:07:03,261 - INFO - [productos] Procesando 59/199: https://colombina.com/co-es/product/brand/quimbaya
+2025-10-13 13:07:04,261 - INFO - [productos] Procesando 60/199: https://colombina.com/co-es/product/brand/kick-back
+2025-10-13 13:07:05,262 - INFO - [productos] Procesando 61/199: https://colombina.com/co-es/product/brand/choco-disk
+2025-10-13 13:07:05,263 - INFO - Scraping: https://colombina.com/co-es/product/brand/choco-disk
+2025-10-13 13:07:06,720 - INFO - [productos] Procesando 62/199: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 13:07:07,721 - INFO - [productos] Procesando 63/199: https://colombina.com/co-es/product/brand/chupileta
+2025-10-13 13:07:07,721 - INFO - Scraping: https://colombina.com/co-es/product/brand/chupileta
+2025-10-13 13:07:09,160 - INFO - [productos] Procesando 64/199: https://colombina.com/co-es/product/brand/muuu
+2025-10-13 13:07:10,161 - INFO - [productos] Procesando 65/199: https://colombina.com/co-es/product/brand/pirulito
+2025-10-13 13:07:11,162 - INFO - [productos] Procesando 66/199: https://colombina.com/co-es/product/brand/snacky
+2025-10-13 13:07:11,163 - INFO - Scraping: https://colombina.com/co-es/product/brand/snacky
+2025-10-13 13:07:12,699 - INFO - [productos] Procesando 67/199: https://colombina.com/co-es/product/category/helados
+2025-10-13 13:07:12,700 - INFO - Scraping: https://colombina.com/co-es/product/category/helados
+2025-10-13 13:07:14,136 - INFO - [productos] Procesando 68/199: https://colombina.com/co-es/product/brand/van-camps
+2025-10-13 13:07:15,138 - INFO - [productos] Procesando 69/199: https://colombina.com/co-es/product/brand/chocmelos
+2025-10-13 13:07:15,138 - INFO - Scraping: https://colombina.com/co-es/product/brand/chocmelos
+2025-10-13 13:07:16,621 - INFO - [productos] Procesando 70/199: https://colombina.com/co-es/product/brand/nucita
+2025-10-13 13:07:16,622 - INFO - Scraping: https://colombina.com/co-es/product/brand/nucita
+2025-10-13 13:07:18,087 - INFO - [productos] Procesando 71/199: https://colombina.com/co-es/product/brand/piazza
+2025-10-13 13:07:19,088 - INFO - [productos] Procesando 72/199: https://colombina.com/co-es/product/brand/nucita
+2025-10-13 13:07:20,089 - INFO - [productos] Procesando 73/199: https://colombina.com/co-es/product/brand/coffee-delight
+2025-10-13 13:07:21,090 - INFO - [productos] Procesando 74/199: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 13:07:21,091 - INFO - Scraping: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 13:07:22,602 - INFO - [productos] Procesando 75/199: https://colombina.com/co-es/product/brand/splot
+2025-10-13 13:07:23,604 - INFO - [productos] Procesando 76/199: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 13:07:24,604 - INFO - [productos] Procesando 77/199: https://colombina.com/co-es/product/brand/mini-bum
+2025-10-13 13:07:24,605 - INFO - Scraping: https://colombina.com/co-es/product/brand/mini-bum
+2025-10-13 13:07:26,151 - INFO - [productos] Procesando 78/199: https://colombina.com/co-es/product/brand/splot
+2025-10-13 13:07:27,152 - INFO - [productos] Procesando 79/199: https://colombina.com/co-es/product/brand/snacky
+2025-10-13 13:07:28,153 - INFO - [productos] Procesando 80/199: https://colombina.com/co-es/product/brand/snake
+2025-10-13 13:07:29,154 - INFO - [productos] Procesando 81/199: https://colombina.com/co-es/product/brand/chocobreak
+2025-10-13 13:07:29,154 - INFO - Scraping: https://colombina.com/co-es/product/brand/chocobreak
+2025-10-13 13:07:30,604 - INFO - [productos] Procesando 82/199: https://colombina.com/co-es/product/brand/la-constancia
+2025-10-13 13:07:31,605 - INFO - [productos] Procesando 83/199: https://colombina.com/co-es/product/brand/cafe-buendia
+2025-10-13 13:07:32,607 - INFO - [productos] Procesando 84/199: https://colombina.com/co-es/product/brand/fruly
+2025-10-13 13:07:33,608 - INFO - [productos] Procesando 85/199: https://colombina.com/co-es/product/category/helados
+2025-10-13 13:07:34,609 - INFO - [productos] Procesando 86/199: https://colombina.com/co-es/product/brand/brinky
+2025-10-13 13:07:35,611 - INFO - [productos] Procesando 87/199: https://colombina.com/co-es/product/brand/fun-mix
+2025-10-13 13:07:35,611 - INFO - Scraping: https://colombina.com/co-es/product/brand/fun-mix
+2025-10-13 13:07:37,053 - INFO - [productos] Procesando 88/199: https://colombina.com/co-es/product/brand/millows
+2025-10-13 13:07:38,054 - INFO - [productos] Procesando 89/199: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 13:07:39,055 - INFO - [productos] Procesando 90/199: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 13:07:40,055 - INFO - [productos] Procesando 91/199: https://colombina.com/co-es/product/brand/grissly
+2025-10-13 13:07:41,056 - INFO - [productos] Procesando 92/199: https://colombina.com/co-es/product/brand/muuu
+2025-10-13 13:07:42,057 - INFO - [productos] Procesando 93/199: https://colombina.com/co-es/product/brand/van-camps
+2025-10-13 13:07:43,058 - INFO - [productos] Procesando 94/199: https://colombina.com/co-es/product/brand/chupileta
+2025-10-13 13:07:44,059 - INFO - [productos] Procesando 95/199: https://colombina.com/co-es/product/brand/moments
+2025-10-13 13:07:45,060 - INFO - [productos] Procesando 96/199: https://colombina.com/co-es/product/brand/fruticas
+2025-10-13 13:07:45,061 - INFO - Scraping: https://colombina.com/co-es/product/brand/fruticas
+2025-10-13 13:07:46,573 - INFO - [productos] Procesando 97/199: https://colombina.com/co-es/product/brand/pirulito
+2025-10-13 13:07:47,573 - INFO - [productos] Procesando 98/199: https://colombina.com/co-es/product/category/cafe
+2025-10-13 13:07:48,575 - INFO - [productos] Procesando 99/199: https://colombina.com/co-es/product/brand/kick-back
+2025-10-13 13:07:49,577 - INFO - [productos] Procesando 100/199: https://colombina.com/co-es/product/brand/millows
+2025-10-13 13:07:50,578 - INFO - [productos] Procesando 101/199: https://colombina.com/co-es/product/category/helados
+2025-10-13 13:07:51,580 - INFO - [productos] Procesando 102/199: https://colombina.com/co-es/product/brand/bon-bon-bum
+2025-10-13 13:07:52,588 - INFO - [productos] Procesando 103/199: https://colombina.com/co-es/product/category/snacks
+2025-10-13 13:07:52,589 - INFO - Scraping: https://colombina.com/co-es/product/category/snacks
+2025-10-13 13:07:54,099 - INFO - [productos] Procesando 104/199: https://colombina.com/co-es/product/brand/crakenas
+2025-10-13 13:07:55,100 - INFO - [productos] Procesando 105/199: https://colombina.com/co-es/product/brand/tipitin
+2025-10-13 13:07:56,101 - INFO - [productos] Procesando 106/199: https://colombina.com/co-es/product/brand/chocmelos
+2025-10-13 13:07:57,103 - INFO - [productos] Procesando 107/199: https://colombina.com/co-es/product/brand/brinky
+2025-10-13 13:07:58,103 - INFO - [productos] Procesando 108/199: https://colombina.com/co-es/product/brand/cafe-buendia
+2025-10-13 13:07:59,104 - INFO - [productos] Procesando 109/199: https://colombina.com/co-es/product/brand/colombina-100
+2025-10-13 13:08:00,104 - INFO - [productos] Procesando 110/199: https://colombina.com/co-es/product/brand/capri
+2025-10-13 13:08:01,105 - INFO - [productos] Procesando 111/199: https://colombina.com/co-es/product/brand/crios-colombina-100
+2025-10-13 13:08:01,105 - INFO - Scraping: https://colombina.com/co-es/product/brand/crios-colombina-100
+2025-10-13 13:08:02,655 - INFO - [productos] Procesando 112/199: https://colombina.com/co-es/product/brand/maxilatto
+2025-10-13 13:08:03,656 - INFO - [productos] Procesando 113/199: https://colombina.com/co-es/product/brand/xtime
+2025-10-13 13:08:04,657 - INFO - [productos] Procesando 114/199: https://colombina.com/co-es/product/brand/moments
+2025-10-13 13:08:05,659 - INFO - [productos] Procesando 115/199: https://colombina.com/co-es/product/brand/snake
+2025-10-13 13:08:06,660 - INFO - [productos] Procesando 116/199: https://colombina.com/co-es/product/brand/choco-disk
+2025-10-13 13:08:07,662 - INFO - [productos] Procesando 117/199: https://colombina.com/co-es/product/brand/fun-mix
+2025-10-13 13:08:08,663 - INFO - [productos] Procesando 118/199: https://colombina.com/co-es/product/brand/chocobreak
+2025-10-13 13:08:09,664 - INFO - [productos] Procesando 119/199: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 13:08:10,666 - INFO - [productos] Procesando 120/199: https://colombina.com/co-es/product/brand/amazon
+2025-10-13 13:08:11,667 - INFO - [productos] Procesando 121/199: https://colombina.com/co-es/product/brand/crios-colombina-100
+2025-10-13 13:08:12,669 - INFO - [productos] Procesando 122/199: https://colombina.com/co-es/product/brand/robin-hood
+2025-10-13 13:08:13,670 - INFO - [productos] Procesando 123/199: https://colombina.com/co-es/product/brand/colombina
+2025-10-13 13:08:14,671 - INFO - [productos] Procesando 124/199: https://colombina.com/co-es/product/category/snacks
+2025-10-13 13:08:15,673 - INFO - [productos] Procesando 125/199: https://colombina.com/co-es/product/brand/chocobreak
+2025-10-13 13:08:16,674 - INFO - [productos] Procesando 126/199: https://colombina.com/co-es/product/brand/amazon
+2025-10-13 13:08:17,675 - INFO - [productos] Procesando 127/199: https://colombina.com/co-es/product/brand/snow-mint
+2025-10-13 13:08:18,677 - INFO - [productos] Procesando 128/199: https://colombina.com/co-es/product/brand/grissly
+2025-10-13 13:08:19,678 - INFO - [productos] Procesando 129/199: https://colombina.com/co-es/product/brand/nucita
+2025-10-13 13:08:20,680 - INFO - [productos] Procesando 130/199: https://colombina.com/co-es/product/brand/fun-mix
+2025-10-13 13:08:21,681 - INFO - [productos] Procesando 131/199: https://colombina.com/co-es/product/brand/tentazione
+2025-10-13 13:08:22,682 - INFO - [productos] Procesando 132/199: https://colombina.com/co-es/product/brand/crakenas
+2025-10-13 13:08:23,683 - INFO - [productos] Procesando 133/199: https://colombina.com/co-es/product/brand/menta-helada
+2025-10-13 13:08:24,684 - INFO - [productos] Procesando 134/199: https://colombina.com/co-es/product/brand/colombina
+2025-10-13 13:08:25,684 - INFO - [productos] Procesando 135/199: https://colombina.com/co-es/product/brand/bon-bon-bum
+2025-10-13 13:08:26,685 - INFO - [productos] Procesando 136/199: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 13:08:27,686 - INFO - [productos] Procesando 137/199: https://colombina.com/co-es/product/brand/kick-back
+2025-10-13 13:08:28,687 - INFO - [productos] Procesando 138/199: https://colombina.com/co-es/product/brand/capri
+2025-10-13 13:08:29,687 - INFO - [productos] Procesando 139/199: https://colombina.com/co-es/product/brand/chocobreak
+2025-10-13 13:08:30,689 - INFO - [productos] Procesando 140/199: https://colombina.com/co-es/product/brand/max
+2025-10-13 13:08:31,690 - INFO - [productos] Procesando 141/199: https://colombina.com/co-es/product/brand/robin-hood
+2025-10-13 13:08:32,691 - INFO - [productos] Procesando 142/199: https://colombina.com/co-es/product/brand/choco-disk
+2025-10-13 13:08:33,692 - INFO - [productos] Procesando 143/199: https://colombina.com/co-es/product/brand/chupileta
+2025-10-13 13:08:34,693 - INFO - [productos] Procesando 144/199: https://colombina.com/co-es/product/brand/nucita
+2025-10-13 13:08:35,694 - INFO - [productos] Procesando 145/199: https://colombina.com/co-es/product/brand/ponky
+2025-10-13 13:08:36,696 - INFO - [productos] Procesando 146/199: https://colombina.com/co-es/product/brand/maxilatto
+2025-10-13 13:08:37,697 - INFO - [productos] Procesando 147/199: https://colombina.com/co-es/product/brand/chocmelos
+2025-10-13 13:08:38,698 - INFO - [productos] Procesando 148/199: https://colombina.com/co-es/product/brand/xtime
+2025-10-13 13:08:39,700 - INFO - [productos] Procesando 149/199: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 13:08:40,702 - INFO - [productos] Procesando 150/199: https://colombina.com/co-es/product/brand/coffee-delight
+2025-10-13 13:08:41,703 - INFO - [productos] Procesando 151/199: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 13:08:41,704 - INFO - Scraping: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 13:08:43,558 - INFO - [productos] Procesando 152/199: https://colombina.com/co-es/product/brand/choco-disk
+2025-10-13 13:08:44,560 - INFO - [productos] Procesando 153/199: https://colombina.com/co-es/product/brand/twist
+2025-10-13 13:08:44,560 - INFO - Scraping: https://colombina.com/co-es/product/brand/twist
+2025-10-13 13:08:46,020 - INFO - [productos] Procesando 154/199: https://colombina.com/co-es/product/brand/max
+2025-10-13 13:08:47,021 - INFO - [productos] Procesando 155/199: https://colombina.com/co-es/product/brand/bridge
+2025-10-13 13:08:48,022 - INFO - [productos] Procesando 156/199: https://colombina.com/co-es/product/brand/menta-helada
+2025-10-13 13:08:49,023 - INFO - [productos] Procesando 157/199: https://colombina.com/co-es/product/brand/bon-bon-bum
+2025-10-13 13:08:50,025 - INFO - [productos] Procesando 158/199: https://colombina.com/co-es/product/brand/pirulito
+2025-10-13 13:08:51,027 - INFO - [productos] Procesando 159/199: https://colombina.com/co-es/product/brand/chocmelos
+2025-10-13 13:08:52,028 - INFO - [productos] Procesando 160/199: https://colombina.com/co-es/product/brand/xtime
+2025-10-13 13:08:53,029 - INFO - [productos] Procesando 161/199: https://colombina.com/co-es/product/brand/snow-mint
+2025-10-13 13:08:54,031 - INFO - [productos] Procesando 162/199: https://colombina.com/co-es/product/brand/snacky
+2025-10-13 13:08:55,032 - INFO - [productos] Procesando 163/199: https://colombina.com/co-es/product/brand/quimbaya
+2025-10-13 13:08:56,034 - INFO - [productos] Procesando 164/199: https://colombina.com/co-es/product/category/temporada
+2025-10-13 13:08:56,034 - INFO - Scraping: https://colombina.com/co-es/product/category/temporada
+2025-10-13 13:08:57,449 - INFO - [productos] Procesando 165/199: https://colombina.com/co-es/product/brand/ponky
+2025-10-13 13:08:58,450 - INFO - [productos] Procesando 166/199: https://colombina.com/co-es/product/brand/la-constancia
+2025-10-13 13:08:59,451 - INFO - [productos] Procesando 167/199: https://colombina.com/co-es/product/brand/van-camps
+2025-10-13 13:09:00,453 - INFO - [productos] Procesando 168/199: https://colombina.com/co-es/product/brand/moments
+2025-10-13 13:09:01,454 - INFO - [productos] Procesando 169/199: https://colombina.com/co-es/product/brand/mordisquetas
+2025-10-13 13:09:02,455 - INFO - [productos] Procesando 170/199: https://colombina.com/co-es/product/brand/colombina
+2025-10-13 13:09:03,456 - INFO - [productos] Procesando 171/199: https://colombina.com/co-es/product/brand/fun-mix
+2025-10-13 13:09:04,458 - INFO - [productos] Procesando 172/199: https://colombina.com/co-es/product/brand/snow-mint
+2025-10-13 13:09:05,459 - INFO - [productos] Procesando 173/199: https://colombina.com/co-es/product/brand/snacky
+2025-10-13 13:09:06,460 - INFO - [productos] Procesando 174/199: https://colombina.com/co-es/product/brand/muuu
+2025-10-13 13:09:07,461 - INFO - [productos] Procesando 175/199: https://colombina.com/co-es/product/brand/mordisquetas
+2025-10-13 13:09:08,463 - INFO - [productos] Procesando 176/199: https://colombina.com/co-es/product/brand/chupileta
+2025-10-13 13:09:09,464 - INFO - [productos] Procesando 177/199: https://colombina.com/co-es/product/brand/max-coco
+2025-10-13 13:09:10,464 - INFO - [productos] Procesando 178/199: https://colombina.com/co-es/product/brand/millows
+2025-10-13 13:09:11,465 - INFO - [productos] Procesando 179/199: https://colombina.com/co-es/product/brand/piazza
+2025-10-13 13:09:12,466 - INFO - [productos] Procesando 180/199: https://colombina.com/co-es/product/brand/snake
+2025-10-13 13:09:13,468 - INFO - [productos] Procesando 181/199: https://colombina.com/co-es/product/brand/menta-helada
+2025-10-13 13:09:14,469 - INFO - [productos] Procesando 182/199: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 13:09:15,470 - INFO - [productos] Procesando 183/199: https://colombina.com/co-es/product/brand/fruly
+2025-10-13 13:09:16,471 - INFO - [productos] Procesando 184/199: https://colombina.com/co-es/product/brand/fruticas
+2025-10-13 13:09:17,472 - INFO - [productos] Procesando 185/199: https://colombina.com/co-es/product/brand/tentazione
+2025-10-13 13:09:18,473 - INFO - [productos] Procesando 186/199: https://colombina.com/co-es/product/brand/tipitin
+2025-10-13 13:09:19,474 - INFO - [productos] Procesando 187/199: https://colombina.com/co-es/product/brand/fruticas
+2025-10-13 13:09:20,475 - INFO - [productos] Procesando 188/199: https://colombina.com/co-es/product/brand/brinky
+2025-10-13 13:09:21,476 - INFO - [productos] Procesando 189/199: https://colombina.com/co-es/product/brand/bridge
+2025-10-13 13:09:22,478 - INFO - [productos] Procesando 190/199: https://colombina.com/co-es/product/brand/tipitin
+2025-10-13 13:09:23,480 - INFO - [productos] Procesando 191/199: https://colombina.com/co-es/product/brand/bridge
+2025-10-13 13:09:24,481 - INFO - [productos] Procesando 192/199: https://colombina.com/co-es/product/brand/splot
+2025-10-13 13:09:25,482 - INFO - [productos] Procesando 193/199: https://colombina.com/co-es/product/brand/max-coco
+2025-10-13 13:09:26,483 - INFO - [productos] Procesando 194/199: https://colombina.com/co-es/product/brand/fruticas
+2025-10-13 13:09:27,484 - INFO - [productos] Procesando 195/199: https://colombina.com/co-es/product/brand/mini-bum
+2025-10-13 13:09:28,485 - INFO - [productos] Procesando 196/199: https://colombina.com/co-es/product/category/temporada
+2025-10-13 13:09:29,486 - INFO - [productos] Procesando 197/199: https://colombina.com/co-es/product/brand/quimbaya
+2025-10-13 13:09:30,487 - INFO - [productos] Procesando 198/199: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 13:09:31,488 - INFO - [productos] Procesando 199/199: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 13:09:32,489 - INFO - Categoría productos completada: 56/199 exitosos
+2025-10-13 13:09:32,490 - INFO - No hay URLs en la categoría: categorias
+2025-10-13 13:09:32,491 - INFO - Procesando categoría: institucional (12 URLs)
+2025-10-13 13:09:32,491 - INFO - [institucional] Procesando 1/12: https://colombina.com/co-es/quienes-somos/plantas-de-produccion
+2025-10-13 13:09:32,492 - INFO - Scraping: https://colombina.com/co-es/quienes-somos/plantas-de-produccion
+2025-10-13 13:09:34,445 - INFO - [institucional] Procesando 2/12: https://colombina.com/co-es/quienes-somos/historia
+2025-10-13 13:09:34,446 - INFO - Scraping: https://colombina.com/co-es/quienes-somos/historia
+2025-10-13 13:09:35,829 - INFO - [institucional] Procesando 3/12: https://colombina.com/co-es/contactanos/trabaja-con-nosotros
+2025-10-13 13:09:35,829 - INFO - Scraping: https://colombina.com/co-es/contactanos/trabaja-con-nosotros
+2025-10-13 13:09:37,180 - INFO - [institucional] Procesando 4/12: https://colombina.com/co-es/quienes-somos/plantas-de-produccion
+2025-10-13 13:09:38,181 - INFO - [institucional] Procesando 5/12: https://colombina.com/co-es/quienes-somos
+2025-10-13 13:09:38,182 - INFO - Scraping: https://colombina.com/co-es/quienes-somos
+2025-10-13 13:09:39,564 - INFO - [institucional] Procesando 6/12: https://colombina.com/co-es/quienes-somos/
+2025-10-13 13:09:39,564 - INFO - Scraping: https://colombina.com/co-es/quienes-somos/
+2025-10-13 13:09:40,963 - INFO - [institucional] Procesando 7/12: https://colombina.com/co-es/quienes-somos/historia
+2025-10-13 13:09:41,965 - INFO - [institucional] Procesando 8/12: https://colombina.com/co-es/quienes-somos/historia
+2025-10-13 13:09:42,966 - INFO - [institucional] Procesando 9/12: https://colombina.com/co-es/contactanos/trabaja-con-nosotros
+2025-10-13 13:09:43,967 - INFO - [institucional] Procesando 10/12: https://colombina.com/co-es/contactanos/trabaja-con-nosotros
+2025-10-13 13:09:44,969 - INFO - [institucional] Procesando 11/12: https://colombina.com/co-es/quienes-somos
+2025-10-13 13:09:45,970 - INFO - [institucional] Procesando 12/12: https://colombina.com/co-es/quienes-somos/plantas-de-produccion
+2025-10-13 13:09:46,971 - INFO - Categoría institucional completada: 5/12 exitosos
+2025-10-13 13:09:46,972 - INFO - Procesando categoría: noticias (8 URLs)
+2025-10-13 13:09:46,973 - INFO - [noticias] Procesando 1/8: https://colombina.com/co-es/blog/detail/283/el-amor-prohibido-mas-esperado-colombina-y-ramo-lanzan-el-helado-de-chocoramo
+2025-10-13 13:09:46,974 - INFO - Scraping: https://colombina.com/co-es/blog/detail/283/el-amor-prohibido-mas-esperado-colombina-y-ramo-lanzan-el-helado-de-chocoramo
+2025-10-13 13:09:48,380 - INFO - [noticias] Procesando 2/8: https://colombina.com/co-es/blog/detail/281/coffee-delight-reta-al-campeon-mundial-de-baristas-a-preparar-un-cappuccino-en-formato-miniatura
+2025-10-13 13:09:48,380 - INFO - Scraping: https://colombina.com/co-es/blog/detail/281/coffee-delight-reta-al-campeon-mundial-de-baristas-a-preparar-un-cappuccino-en-formato-miniatura
+2025-10-13 13:09:49,775 - INFO - [noticias] Procesando 3/8: https://colombina.com/co-es/blog/detail/285/que-pasa-cuando-la-chupeta-con-chicle-mas-famosa-y-la-gaseosa-mas-querida-de-colombia-se-cruzan
+2025-10-13 13:09:49,775 - INFO - Scraping: https://colombina.com/co-es/blog/detail/285/que-pasa-cuando-la-chupeta-con-chicle-mas-famosa-y-la-gaseosa-mas-querida-de-colombia-se-cruzan
+2025-10-13 13:09:51,137 - INFO - [noticias] Procesando 4/8: https://colombina.com/blog
+2025-10-13 13:09:51,138 - INFO - Scraping: https://colombina.com/blog
+2025-10-13 13:09:52,704 - INFO - [noticias] Procesando 5/8: https://colombina.com/co-es/blog/detail/277/colombina-y-tajin-presentan-nuevo-remix-bon-bon-bum-x-tajin-la-fusion-que-internet-hizo-realidad
+2025-10-13 13:09:52,705 - INFO - Scraping: https://colombina.com/co-es/blog/detail/277/colombina-y-tajin-presentan-nuevo-remix-bon-bon-bum-x-tajin-la-fusion-que-internet-hizo-realidad
+2025-10-13 13:09:54,152 - INFO - [noticias] Procesando 6/8: https://colombina.com/dxp/assets/css/newBlog.css
+2025-10-13 13:09:54,153 - INFO - Scraping: https://colombina.com/dxp/assets/css/newBlog.css
+2025-10-13 13:09:54,307 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/newBlog.css, saltando...
+2025-10-13 13:09:55,308 - INFO - [noticias] Procesando 7/8: https://colombina.com/co-es/blog
+2025-10-13 13:09:55,309 - INFO - Scraping: https://colombina.com/co-es/blog
+2025-10-13 13:09:56,726 - INFO - [noticias] Procesando 8/8: http://colombina.com/blog
+2025-10-13 13:09:56,726 - INFO - Scraping: http://colombina.com/blog
+2025-10-13 13:09:58,546 - INFO - Categoría noticias completada: 7/8 exitosos
+2025-10-13 13:09:58,547 - INFO - Procesando categoría: contacto (3 URLs)
+2025-10-13 13:09:58,547 - INFO - [contacto] Procesando 1/3: https://colombina.com/co-es/contactanos
+2025-10-13 13:09:58,547 - INFO - Scraping: https://colombina.com/co-es/contactanos
+2025-10-13 13:09:59,894 - INFO - [contacto] Procesando 2/3: https://colombina.com/co-es/contactanos
+2025-10-13 13:10:00,895 - INFO - [contacto] Procesando 3/3: https://colombina.com/co-es/contactanos/lineas-de-atencion
+2025-10-13 13:10:00,895 - INFO - Scraping: https://colombina.com/co-es/contactanos/lineas-de-atencion
+2025-10-13 13:10:02,332 - INFO - Categoría contacto completada: 2/3 exitosos
+2025-10-13 13:10:02,332 - INFO - No hay URLs en la categoría: social
+2025-10-13 13:10:02,333 - INFO - Procesando categoría: externos (8 URLs)
+2025-10-13 13:10:02,333 - INFO - [externos] Procesando 1/8: javascript:void(0)
+2025-10-13 13:10:02,334 - INFO - Scraping: javascript:void(0)
+2025-10-13 13:10:02,337 - ERROR - Error de red al acceder a javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 13:10:03,338 - INFO - [externos] Procesando 2/8: javascript:void(0)
+2025-10-13 13:10:03,338 - INFO - Scraping: javascript:void(0)
+2025-10-13 13:10:03,340 - ERROR - Error de red al acceder a javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 13:10:04,341 - INFO - [externos] Procesando 3/8: javascript:void(0)
+2025-10-13 13:10:04,341 - INFO - Scraping: javascript:void(0)
+2025-10-13 13:10:04,342 - ERROR - Error de red al acceder a javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 13:10:05,343 - INFO - [externos] Procesando 4/8: javascript:void(0)
+2025-10-13 13:10:05,344 - INFO - Scraping: javascript:void(0)
+2025-10-13 13:10:05,346 - ERROR - Error de red al acceder a javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 13:10:06,347 - INFO - [externos] Procesando 5/8: javascript:void(0)
+2025-10-13 13:10:06,348 - INFO - Scraping: javascript:void(0)
+2025-10-13 13:10:06,351 - ERROR - Error de red al acceder a javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 13:10:07,352 - INFO - [externos] Procesando 6/8: javascript:void(0)
+2025-10-13 13:10:07,352 - INFO - Scraping: javascript:void(0)
+2025-10-13 13:10:07,355 - ERROR - Error de red al acceder a javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 13:10:08,356 - INFO - [externos] Procesando 7/8: javascript:void(0)
+2025-10-13 13:10:08,357 - INFO - Scraping: javascript:void(0)
+2025-10-13 13:10:08,359 - ERROR - Error de red al acceder a javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 13:10:09,360 - INFO - [externos] Procesando 8/8: javascript:void(0)
+2025-10-13 13:10:09,361 - INFO - Scraping: javascript:void(0)
+2025-10-13 13:10:09,363 - ERROR - Error de red al acceder a javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 13:10:10,364 - INFO - Categoría externos completada: 0/8 exitosos
+2025-10-13 13:10:10,365 - INFO - Procesando categoría: otros (64 URLs)
+2025-10-13 13:10:10,365 - INFO - [otros] Procesando 1/64: https://colombina.com/co-es
+2025-10-13 13:10:10,365 - INFO - Scraping: https://colombina.com/co-es
+2025-10-13 13:10:11,824 - INFO - [otros] Procesando 2/64: https://colombina.com/co-es/linea-etica
+2025-10-13 13:10:11,825 - INFO - Scraping: https://colombina.com/co-es/linea-etica
+2025-10-13 13:10:13,102 - INFO - [otros] Procesando 3/64: https://colombina.com/dxp/assets/css/style.css
+2025-10-13 13:10:13,102 - INFO - Scraping: https://colombina.com/dxp/assets/css/style.css
+2025-10-13 13:10:13,368 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/style.css, saltando...
+2025-10-13 13:10:14,370 - INFO - [otros] Procesando 4/64: https://colombina.com/co-es/inversionistas
+2025-10-13 13:10:14,371 - INFO - Scraping: https://colombina.com/co-es/inversionistas
+2025-10-13 13:10:15,740 - INFO - [otros] Procesando 5/64: https://colombina.com/co-es/gestion-de-sostenibilidad
+2025-10-13 13:10:15,740 - INFO - Scraping: https://colombina.com/co-es/gestion-de-sostenibilidad
+2025-10-13 13:10:17,357 - INFO - [otros] Procesando 6/64: https://colombina.com/dxp/assets/css/select2.min.css
+2025-10-13 13:10:17,358 - INFO - Scraping: https://colombina.com/dxp/assets/css/select2.min.css
+2025-10-13 13:10:17,480 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/select2.min.css, saltando...
+2025-10-13 13:10:18,481 - INFO - [otros] Procesando 7/64: https://colombina.com/dxp/assets/css/intlTelInput.css
+2025-10-13 13:10:18,482 - INFO - Scraping: https://colombina.com/dxp/assets/css/intlTelInput.css
+2025-10-13 13:10:18,629 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/intlTelInput.css, saltando...
+2025-10-13 13:10:19,630 - INFO - [otros] Procesando 8/64: https://colombina.com/co-es/proveedores
+2025-10-13 13:10:19,630 - INFO - Scraping: https://colombina.com/co-es/proveedores
+2025-10-13 13:10:21,048 - INFO - [otros] Procesando 9/64: https://colombina.com/co-es
+2025-10-13 13:10:22,049 - INFO - [otros] Procesando 10/64: https://colombina.com/co-es/proveedores
+2025-10-13 13:10:23,050 - INFO - [otros] Procesando 11/64: https://colombina.com/co-es/energia
+2025-10-13 13:10:23,051 - INFO - Scraping: https://colombina.com/co-es/energia
+2025-10-13 13:10:24,424 - INFO - [otros] Procesando 12/64: http://stage.colombina.com//uploads/legal/Colombina_politica-de-cookies.pdf
+2025-10-13 13:10:24,424 - INFO - Scraping: http://stage.colombina.com//uploads/legal/Colombina_politica-de-cookies.pdf
+2025-10-13 13:10:26,367 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-10-13 13:10:26,374 - WARNING - Contenido muy corto en http://stage.colombina.com//uploads/legal/Colombina_politica-de-cookies.pdf, saltando...
+2025-10-13 13:10:27,374 - INFO - [otros] Procesando 13/64: https://colombina.com/co-es/sostenibilidad
+2025-10-13 13:10:27,375 - INFO - Scraping: https://colombina.com/co-es/sostenibilidad
+2025-10-13 13:10:28,761 - INFO - [otros] Procesando 14/64: https://colombina.com/co-es/clientes
+2025-10-13 13:10:28,761 - INFO - Scraping: https://colombina.com/co-es/clientes
+2025-10-13 13:10:30,001 - INFO - [otros] Procesando 15/64: https://colombina.com/co-es/
+2025-10-13 13:10:30,002 - INFO - Scraping: https://colombina.com/co-es/
+2025-10-13 13:10:31,430 - INFO - [otros] Procesando 16/64: https://colombina.com/co-es
+2025-10-13 13:10:32,431 - INFO - [otros] Procesando 17/64: https://colombina.com/co-es/energia
+2025-10-13 13:10:33,433 - INFO - [otros] Procesando 18/64: https://colombina.com/co-es/informacion-legal
+2025-10-13 13:10:33,433 - INFO - Scraping: https://colombina.com/co-es/informacion-legal
+2025-10-13 13:10:34,769 - INFO - [otros] Procesando 19/64: https://colombina.com/co-es/sostenibilidad/estrategia
+2025-10-13 13:10:34,769 - INFO - Scraping: https://colombina.com/co-es/sostenibilidad/estrategia
+2025-10-13 13:10:36,159 - INFO - [otros] Procesando 20/64: https://colombina.com/co-es/login
+2025-10-13 13:10:36,159 - INFO - Scraping: https://colombina.com/co-es/login
+2025-10-13 13:10:37,442 - INFO - [otros] Procesando 21/64: https://colombina.com/co-es/politica-de-tratamiento-de-datos-personales
+2025-10-13 13:10:37,443 - INFO - Scraping: https://colombina.com/co-es/politica-de-tratamiento-de-datos-personales
+2025-10-13 13:10:38,725 - INFO - [otros] Procesando 22/64: https://colombina.com/co-es/informacion-legal
+2025-10-13 13:10:39,726 - INFO - [otros] Procesando 23/64: https://colombina.com/co-es/sostenibilidad/reportes
+2025-10-13 13:10:39,726 - INFO - Scraping: https://colombina.com/co-es/sostenibilidad/reportes
+2025-10-13 13:10:41,122 - INFO - [otros] Procesando 24/64: http://stage.colombina.com//uploads/legal/Colombina_terminos-y-condiciones.pdf
+2025-10-13 13:10:41,122 - INFO - Scraping: http://stage.colombina.com//uploads/legal/Colombina_terminos-y-condiciones.pdf
+2025-10-13 13:10:42,252 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-10-13 13:10:42,262 - WARNING - Contenido muy corto en http://stage.colombina.com//uploads/legal/Colombina_terminos-y-condiciones.pdf, saltando...
+2025-10-13 13:10:43,263 - INFO - [otros] Procesando 25/64: https://fundacioncolombina.com/
+2025-10-13 13:10:43,264 - INFO - Scraping: https://fundacioncolombina.com/
+2025-10-13 13:10:44,889 - INFO - [otros] Procesando 26/64: https://colombina.com/co-es/linea-etica
+2025-10-13 13:10:45,890 - INFO - [otros] Procesando 27/64: https://colombina.com/uploads/legal/Colombina_politica-de-cookies.pdf
+2025-10-13 13:10:45,890 - INFO - Scraping: https://colombina.com/uploads/legal/Colombina_politica-de-cookies.pdf
+2025-10-13 13:10:46,386 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-10-13 13:10:46,394 - WARNING - Contenido muy corto en https://colombina.com/uploads/legal/Colombina_politica-de-cookies.pdf, saltando...
+2025-10-13 13:10:47,394 - INFO - [otros] Procesando 28/64: https://colombina.com/co-es/
+2025-10-13 13:10:48,396 - INFO - [otros] Procesando 29/64: https://colombina.com/co-es/gestion-de-sostenibilidad
+2025-10-13 13:10:49,397 - INFO - [otros] Procesando 30/64: https://colombina.com/co-es/linea-etica
+2025-10-13 13:10:50,398 - INFO - [otros] Procesando 31/64: https://colombina.com/co-es/sostenibilidad/resultados
+2025-10-13 13:10:50,398 - INFO - Scraping: https://colombina.com/co-es/sostenibilidad/resultados
+2025-10-13 13:10:51,868 - INFO - [otros] Procesando 32/64: https://colombina.com/co-es/promociones
+2025-10-13 13:10:51,868 - INFO - Scraping: https://colombina.com/co-es/promociones
+2025-10-13 13:10:53,163 - INFO - [otros] Procesando 33/64: https://sostenibilidadcolombina.com
+2025-10-13 13:10:53,164 - INFO - Scraping: https://sostenibilidadcolombina.com
+2025-10-13 13:10:55,682 - INFO - [otros] Procesando 34/64: https://colombina.com/co-es/proveedores
+2025-10-13 13:10:56,683 - INFO - [otros] Procesando 35/64: https://colombina.com/promociones
+2025-10-13 13:10:56,691 - INFO - Scraping: https://colombina.com/promociones
+2025-10-13 13:10:58,128 - INFO - [otros] Procesando 36/64: https://colombina.com//uploads/legal/Aviso%20de%20privacidad.pdf
+2025-10-13 13:10:58,129 - INFO - Scraping: https://colombina.com//uploads/legal/Aviso%20de%20privacidad.pdf
+2025-10-13 13:10:58,748 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-10-13 13:10:58,760 - WARNING - Contenido muy corto en https://colombina.com//uploads/legal/Aviso%20de%20privacidad.pdf, saltando...
+2025-10-13 13:10:59,761 - INFO - [otros] Procesando 37/64: https://fundacioncolombina.com
+2025-10-13 13:10:59,761 - INFO - Scraping: https://fundacioncolombina.com
+2025-10-13 13:11:01,392 - INFO - [otros] Procesando 38/64: https://colombina.com/co-es
+2025-10-13 13:11:02,392 - INFO - [otros] Procesando 39/64: https://colombina.com/co-es/gestion-de-sostenibilidad
+2025-10-13 13:11:03,394 - INFO - [otros] Procesando 40/64: https://colombina.com/dxp/assets/css/newpage.css
+2025-10-13 13:11:03,394 - INFO - Scraping: https://colombina.com/dxp/assets/css/newpage.css
+2025-10-13 13:11:03,513 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/newpage.css, saltando...
+2025-10-13 13:11:04,514 - INFO - [otros] Procesando 41/64: https://colombina.com/index.html
+2025-10-13 13:11:04,515 - INFO - Scraping: https://colombina.com/index.html
+2025-10-13 13:11:06,401 - INFO - [otros] Procesando 42/64: https://colombina.com/co-es
+2025-10-13 13:11:07,403 - INFO - [otros] Procesando 43/64: https://colombina.com/co-es/sostenibilidad/resultados
+2025-10-13 13:11:08,403 - INFO - [otros] Procesando 44/64: https://colombina.com/co-es/sostenibilidad/estrategia
+2025-10-13 13:11:09,404 - INFO - [otros] Procesando 45/64: https://colombina.com/co-es/inversionistas
+2025-10-13 13:11:10,405 - INFO - [otros] Procesando 46/64: https://colombina.com/co-es/inversionistas
+2025-10-13 13:11:11,406 - INFO - [otros] Procesando 47/64: https://fundacioncolombina.com
+2025-10-13 13:11:12,408 - INFO - [otros] Procesando 48/64: https://colombina.com/co-es/sostenibilidad/reportes
+2025-10-13 13:11:13,409 - INFO - [otros] Procesando 49/64: https://colombina.com/dxp/assets/css/owl.theme.default.min.css
+2025-10-13 13:11:13,410 - INFO - Scraping: https://colombina.com/dxp/assets/css/owl.theme.default.min.css
+2025-10-13 13:11:13,536 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/owl.theme.default.min.css, saltando...
+2025-10-13 13:11:14,538 - INFO - [otros] Procesando 50/64: https://colombina.com/co-es/sostenibilidad
+2025-10-13 13:11:15,539 - INFO - [otros] Procesando 51/64: https://colombina.com/co-es/energia
+2025-10-13 13:11:16,540 - INFO - [otros] Procesando 52/64: https://colombina.com/dxp/assets/css/newHome.css
+2025-10-13 13:11:16,540 - INFO - Scraping: https://colombina.com/dxp/assets/css/newHome.css
+2025-10-13 13:11:16,660 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/newHome.css, saltando...
+2025-10-13 13:11:17,661 - INFO - [otros] Procesando 53/64: https://colombina.com/co-es/sostenibilidad
+2025-10-13 13:11:18,662 - INFO - [otros] Procesando 54/64: https://colombina.com/dxp/assets/css/owl.carousel.min.css
+2025-10-13 13:11:18,662 - INFO - Scraping: https://colombina.com/dxp/assets/css/owl.carousel.min.css
+2025-10-13 13:11:18,799 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/owl.carousel.min.css, saltando...
+2025-10-13 13:11:19,800 - INFO - [otros] Procesando 55/64: https://colombina.com/co-es/informacion-legal
+2025-10-13 13:11:20,801 - INFO - [otros] Procesando 56/64: https://colombina.com/dxp/assets/css/bootstrap.css
+2025-10-13 13:11:20,801 - INFO - Scraping: https://colombina.com/dxp/assets/css/bootstrap.css
+2025-10-13 13:11:21,060 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/bootstrap.css, saltando...
+2025-10-13 13:11:22,061 - INFO - [otros] Procesando 57/64: https://colombina.com/dxp/assets/images/favicon.png
+2025-10-13 13:11:22,062 - INFO - Scraping: https://colombina.com/dxp/assets/images/favicon.png
+2025-10-13 13:11:22,202 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-10-13 13:11:22,204 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/images/favicon.png, saltando...
+2025-10-13 13:11:23,204 - INFO - [otros] Procesando 58/64: https://colombina.com/co-es/sostenibilidad/estrategia
+2025-10-13 13:11:24,205 - INFO - [otros] Procesando 59/64: https://colombina.com/co-es/sostenibilidad/resultados
+2025-10-13 13:11:25,207 - INFO - [otros] Procesando 60/64: https://colombina.com/co-es/clientes
+2025-10-13 13:11:26,208 - INFO - [otros] Procesando 61/64: https://colombina.com/co-es/clientes
+2025-10-13 13:11:27,209 - INFO - [otros] Procesando 62/64: https://colombina.com/co-es/sostenibilidad/reportes
+2025-10-13 13:11:28,210 - INFO - [otros] Procesando 63/64: http://colombina.com/co-es/preguntas-frecuentes
+2025-10-13 13:11:28,211 - INFO - Scraping: http://colombina.com/co-es/preguntas-frecuentes
+2025-10-13 13:11:29,693 - INFO - [otros] Procesando 64/64: https://colombina.com/uploads/Sostenibilidad/IS_Colombina_2024-vr_web%20(6).pdf
+2025-10-13 13:11:29,694 - INFO - Scraping: https://colombina.com/uploads/Sostenibilidad/IS_Colombina_2024-vr_web%20(6).pdf
+2025-10-13 13:11:32,035 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-10-13 13:11:32,075 - WARNING - Contenido muy corto en https://colombina.com/uploads/Sostenibilidad/IS_Colombina_2024-vr_web%20(6).pdf, saltando...
+2025-10-13 13:11:33,076 - INFO - Categoría otros completada: 22/64 exitosos
+2025-10-13 13:11:33,078 - INFO - Reporte guardado en: colombina_content/SCRAPING_REPORT.md
+2025-10-13 13:11:33,079 - INFO - Proceso de scraping completado!

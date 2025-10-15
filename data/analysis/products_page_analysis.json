@@ -1,0 +1,25 @@
+{
+  "url": "https://colombina.com/co-es/product",
+  "timestamp": "2025-10-13T18:55:35.599231",
+  "page_size": 161766,
+  "status_code": 200,
+  "title": "Colombina - El Sabor Es Infinito",
+  "product_containers": {
+    ".product": 1,
+    ".item": 6,
+    "[class*=\"product\"]": 247,
+    "[class*=\"item\"]": 85
+  },
+  "scripts_count": 28,
+  "forms_count": 0,
+  "pagination_detected": true,
+  "brand_links": 85,
+  "category_links": 18,
+  "spa_detected": false,
+  "spa_indicators": [],
+  "product_images": 1,
+  "recommendations": [
+    "category_based_scraping",
+    "pagination_handling"
+  ]
+}

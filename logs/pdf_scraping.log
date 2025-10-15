@@ -1,0 +1,43 @@
+2025-10-13 18:32:32,182 - INFO - Estructura creada en: pdf_extraction
+2025-10-13 18:32:33,705 - WARNING - Paquetes faltantes: ['pdfplumber']
+2025-10-13 18:32:33,706 - INFO - Instalando dependencias necesarias...
+2025-10-13 18:32:36,534 - INFO - ✅ pdfplumber instalado
+2025-10-13 18:32:36,534 - INFO - 🚀 Iniciando procesamiento de PDFs...
+2025-10-13 18:32:36,535 - INFO - 📁 Encontrados 10 archivos PDF
+2025-10-13 18:32:36,538 - INFO - 📄 Procesando 1/10: f-0-40-17598805_IhyWjx6q_Instructivo_portal_de_proveedores_2024.pdf
+2025-10-13 18:32:36,539 - INFO - 🔍 Procesando: f-0-40-17598805_IhyWjx6q_Instructivo_portal_de_proveedores_2024.pdf
+2025-10-13 18:32:38,646 - INFO - ✅ f-0-40-17598805_IhyWjx6q_Instructivo_portal_de_proveedores_2024.pdf procesado exitosamente
+2025-10-13 18:32:38,646 - INFO - 📄 Procesando 2/10: f-0-40-17457004_q36gmZXR_Colombina_politica-de-proteccion-de-datos-personales.pdf
+2025-10-13 18:32:38,646 - INFO - 🔍 Procesando: f-0-40-17457004_q36gmZXR_Colombina_politica-de-proteccion-de-datos-personales.pdf
+2025-10-13 18:32:43,048 - INFO - ✅ f-0-40-17457004_q36gmZXR_Colombina_politica-de-proteccion-de-datos-personales.pdf procesado exitosamente
+2025-10-13 18:32:43,048 - INFO - 📄 Procesando 3/10: Política Protección Datos Personales Distribuidora 2022 (30032022).pdf
+2025-10-13 18:32:43,048 - INFO - 🔍 Procesando: Política Protección Datos Personales Distribuidora 2022 (30032022).pdf
+2025-10-13 18:32:46,435 - INFO - ✅ Política Protección Datos Personales Distribuidora 2022 (30032022).pdf procesado exitosamente
+2025-10-13 18:32:46,436 - INFO - 📄 Procesando 4/10: Informe anual Colombina 2024 (1).pdf
+2025-10-13 18:32:46,436 - INFO - 🔍 Procesando: Informe anual Colombina 2024 (1).pdf
+2025-10-13 18:33:08,496 - INFO - ✅ Informe anual Colombina 2024 (1).pdf procesado exitosamente
+2025-10-13 18:33:08,497 - INFO - 📄 Procesando 5/10: Coìdigo de conducta responsable 2025.pdf
+2025-10-13 18:33:08,498 - INFO - 🔍 Procesando: Coìdigo de conducta responsable 2025.pdf
+2025-10-13 18:33:11,426 - WARNING - Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-10-13 18:33:11,430 - WARNING - Cannot set gray non-stroke color because /'P1' is an invalid float value
+2025-10-13 18:33:11,442 - WARNING - Cannot set gray non-stroke color because /'P2' is an invalid float value
+2025-10-13 18:33:18,345 - WARNING - Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-10-13 18:33:18,347 - WARNING - Cannot set gray non-stroke color because /'P1' is an invalid float value
+2025-10-13 18:33:18,419 - INFO - ✅ Coìdigo de conducta responsable 2025.pdf procesado exitosamente
+2025-10-13 18:33:18,419 - INFO - 📄 Procesando 6/10: Política Protección Datos Personales Colombina del Cauca 2022 (30032022).pdf
+2025-10-13 18:33:18,419 - INFO - 🔍 Procesando: Política Protección Datos Personales Colombina del Cauca 2022 (30032022).pdf
+2025-10-13 18:33:21,474 - INFO - ✅ Política Protección Datos Personales Colombina del Cauca 2022 (30032022).pdf procesado exitosamente
+2025-10-13 18:33:21,474 - INFO - 📄 Procesando 7/10: Política Protección Datos Personales Conservas 2022 (30032022).pdf
+2025-10-13 18:33:21,475 - INFO - 🔍 Procesando: Política Protección Datos Personales Conservas 2022 (30032022).pdf
+2025-10-13 18:33:24,985 - INFO - ✅ Política Protección Datos Personales Conservas 2022 (30032022).pdf procesado exitosamente
+2025-10-13 18:33:24,986 - INFO - 📄 Procesando 8/10: Política Protección Datos Personales Comexa 2022 (30032022).pdf
+2025-10-13 18:33:24,986 - INFO - 🔍 Procesando: Política Protección Datos Personales Comexa 2022 (30032022).pdf
+2025-10-13 18:33:30,115 - INFO - ✅ Política Protección Datos Personales Comexa 2022 (30032022).pdf procesado exitosamente
+2025-10-13 18:33:30,116 - INFO - 📄 Procesando 9/10: Política Protección Datos Personales Fuerza Logística 2022 (30032022).pdf
+2025-10-13 18:33:30,116 - INFO - 🔍 Procesando: Política Protección Datos Personales Fuerza Logística 2022 (30032022).pdf
+2025-10-13 18:33:33,242 - INFO - ✅ Política Protección Datos Personales Fuerza Logística 2022 (30032022).pdf procesado exitosamente
+2025-10-13 18:33:33,243 - INFO - 📄 Procesando 10/10: PTEE - COLOMBINA S.A. (1).pdf
+2025-10-13 18:33:33,243 - INFO - 🔍 Procesando: PTEE - COLOMBINA S.A. (1).pdf
+2025-10-13 18:33:39,810 - INFO - ✅ PTEE - COLOMBINA S.A. (1).pdf procesado exitosamente
+2025-10-13 18:33:39,812 - INFO - 📋 Reporte final guardado en: pdf_extraction\final_report.md
+2025-10-13 18:33:39,813 - INFO - 🎉 Procesamiento completado!

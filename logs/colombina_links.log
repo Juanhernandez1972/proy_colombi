@@ -1,0 +1,7 @@
+2025-10-13 11:37:33,685 - INFO - Iniciando extracción de links de Colombina...
+2025-10-13 11:37:33,685 - INFO - Extrayendo links de: https://colombina.com/co-es
+2025-10-13 11:37:34,586 - INFO - Encontrados 108 links únicos en https://colombina.com/co-es
+2025-10-13 11:37:35,587 - INFO - Extracción completada. Total de links únicos encontrados: 294
+2025-10-13 11:37:35,596 - INFO - Links guardados en colombina_links.json
+2025-10-13 11:37:35,599 - INFO - Links guardados en colombina_links.csv
+2025-10-13 11:37:35,602 - INFO - Links categorizados guardados en colombina_links_categorized.json

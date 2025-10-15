@@ -1,0 +1,402 @@
+2025-10-13 19:53:46,739 - INFO - 🚀 INICIANDO SCRAPING DE PRODUCTOS POR CATEGORÍAS
+2025-10-13 19:53:46,740 - INFO - ============================================================
+2025-10-13 19:53:46,740 - INFO - 📂 Extrayendo categorías de productos...
+2025-10-13 19:53:46,740 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 19:53:47,712 - INFO - ✅ Encontradas 9 categorías
+2025-10-13 19:53:47,712 - INFO -    1. Café → https://colombina.com/co-es/product/category/cafe
+2025-10-13 19:53:47,713 - INFO -    2. Chocolatería → https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 19:53:47,713 - INFO -    3. Dulces → https://colombina.com/co-es/product/category/dulceria
+2025-10-13 19:53:47,713 - INFO -    4. Enlatados de Pescado → https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 19:53:47,713 - INFO -    5. Galletas → https://colombina.com/co-es/product/category/galleteria
+2025-10-13 19:53:47,713 - INFO -    6. Helados → https://colombina.com/co-es/product/category/helados
+2025-10-13 19:53:47,714 - INFO -    7. Salsas y Aderezos → https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 19:53:47,714 - INFO -    8. Snacks → https://colombina.com/co-es/product/category/snacks
+2025-10-13 19:53:47,714 - INFO -    9. Temporada → https://colombina.com/co-es/product/category/temporada
+2025-10-13 19:53:47,714 - INFO - 
+📂 CATEGORÍA 1/9: Café
+2025-10-13 19:53:47,714 - INFO - --------------------------------------------------
+2025-10-13 19:53:47,714 - INFO - 🛒 Procesando categoría: Café
+2025-10-13 19:53:47,715 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/cafe
+2025-10-13 19:53:47,715 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/cafe
+2025-10-13 19:53:48,222 - INFO - ✅ Usando selector '[class*="product"]': 38 elementos
+2025-10-13 19:53:48,227 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 19:53:48,651 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 19:53:49,083 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/cafe
+2025-10-13 19:53:49,476 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/cafe
+2025-10-13 19:53:49,956 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/cafe
+2025-10-13 19:53:50,405 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/cafe
+2025-10-13 19:53:50,901 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:53:51,369 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:53:51,796 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:53:52,260 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 19:53:52,280 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 19:53:52,280 - INFO - 🎉 Total productos en Café: 13
+2025-10-13 19:53:52,280 - INFO - ✅ Café: 13 productos
+2025-10-13 19:53:54,281 - INFO - 
+📂 CATEGORÍA 2/9: Chocolatería
+2025-10-13 19:53:54,282 - INFO - --------------------------------------------------
+2025-10-13 19:53:54,284 - INFO - 🛒 Procesando categoría: Chocolatería
+2025-10-13 19:53:54,284 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 19:53:54,285 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 19:53:54,776 - INFO - ✅ Usando selector '[class*="product"]': 52 elementos
+2025-10-13 19:53:54,779 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 19:53:55,102 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 19:53:55,435 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 19:53:55,758 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 19:53:56,105 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 19:53:56,423 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 19:53:56,763 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:53:57,104 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:53:57,422 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:53:57,739 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 19:53:57,758 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 19:53:57,759 - INFO - 🎉 Total productos en Chocolatería: 13
+2025-10-13 19:53:57,759 - INFO - ✅ Chocolatería: 13 productos
+2025-10-13 19:53:59,760 - INFO - 
+📂 CATEGORÍA 3/9: Dulces
+2025-10-13 19:53:59,760 - INFO - --------------------------------------------------
+2025-10-13 19:53:59,760 - INFO - 🛒 Procesando categoría: Dulces
+2025-10-13 19:53:59,761 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 19:53:59,761 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 19:54:00,163 - INFO - ✅ Usando selector '[class*="product"]': 60 elementos
+2025-10-13 19:54:00,166 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 19:54:00,672 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 19:54:01,105 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 19:54:01,545 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 19:54:02,064 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 19:54:02,513 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 19:54:02,986 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:03,399 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:03,781 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:04,100 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 19:54:04,121 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 19:54:04,121 - INFO - 🎉 Total productos en Dulces: 13
+2025-10-13 19:54:04,121 - INFO - ✅ Dulces: 13 productos
+2025-10-13 19:54:06,122 - INFO - 
+📂 CATEGORÍA 4/9: Enlatados de Pescado
+2025-10-13 19:54:06,123 - INFO - --------------------------------------------------
+2025-10-13 19:54:06,124 - INFO - 🛒 Procesando categoría: Enlatados de Pescado
+2025-10-13 19:54:06,125 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 19:54:06,126 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 19:54:06,691 - INFO - ✅ Usando selector '[class*="product"]': 40 elementos
+2025-10-13 19:54:06,695 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 19:54:07,117 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 19:54:07,521 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 19:54:07,948 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 19:54:08,365 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 19:54:08,772 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 19:54:09,180 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:09,482 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:09,786 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:10,099 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 19:54:10,119 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 19:54:10,120 - INFO - 🎉 Total productos en Enlatados de Pescado: 13
+2025-10-13 19:54:10,120 - INFO - ✅ Enlatados de Pescado: 13 productos
+2025-10-13 19:54:12,120 - INFO - 
+📂 CATEGORÍA 5/9: Galletas
+2025-10-13 19:54:12,121 - INFO - --------------------------------------------------
+2025-10-13 19:54:12,122 - INFO - 🛒 Procesando categoría: Galletas
+2025-10-13 19:54:12,123 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 19:54:12,123 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 19:54:12,614 - INFO - ✅ Usando selector '[class*="product"]': 50 elementos
+2025-10-13 19:54:12,616 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 19:54:13,086 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 19:54:13,504 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 19:54:13,953 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 19:54:14,424 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 19:54:14,863 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 19:54:15,349 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:15,741 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:16,225 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:16,639 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 19:54:16,661 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 19:54:16,661 - INFO - 🎉 Total productos en Galletas: 13
+2025-10-13 19:54:16,661 - INFO - ✅ Galletas: 13 productos
+2025-10-13 19:54:18,662 - INFO - 
+📂 CATEGORÍA 6/9: Helados
+2025-10-13 19:54:18,663 - INFO - --------------------------------------------------
+2025-10-13 19:54:18,664 - INFO - 🛒 Procesando categoría: Helados
+2025-10-13 19:54:18,664 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/helados
+2025-10-13 19:54:18,665 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/helados
+2025-10-13 19:54:19,077 - INFO - ✅ Usando selector '[class*="product"]': 54 elementos
+2025-10-13 19:54:19,080 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 19:54:19,564 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 19:54:20,020 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/helados
+2025-10-13 19:54:20,446 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/helados
+2025-10-13 19:54:20,960 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/helados
+2025-10-13 19:54:21,391 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/helados
+2025-10-13 19:54:21,851 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:22,155 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:22,485 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:22,779 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 19:54:22,801 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 19:54:22,801 - INFO - 🎉 Total productos en Helados: 13
+2025-10-13 19:54:22,801 - INFO - ✅ Helados: 13 productos
+2025-10-13 19:54:24,802 - INFO - 
+📂 CATEGORÍA 7/9: Salsas y Aderezos
+2025-10-13 19:54:24,803 - INFO - --------------------------------------------------
+2025-10-13 19:54:24,803 - INFO - 🛒 Procesando categoría: Salsas y Aderezos
+2025-10-13 19:54:24,804 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 19:54:24,805 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 19:54:25,264 - INFO - ✅ Usando selector '[class*="product"]': 80 elementos
+2025-10-13 19:54:25,267 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 19:54:25,746 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 19:54:26,169 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 19:54:26,588 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 19:54:27,134 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 19:54:27,563 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 19:54:28,052 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:28,446 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:28,860 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:29,269 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 19:54:29,294 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 19:54:29,294 - INFO - 🎉 Total productos en Salsas y Aderezos: 13
+2025-10-13 19:54:29,294 - INFO - ✅ Salsas y Aderezos: 13 productos
+2025-10-13 19:54:31,295 - INFO - 
+📂 CATEGORÍA 8/9: Snacks
+2025-10-13 19:54:31,296 - INFO - --------------------------------------------------
+2025-10-13 19:54:31,297 - INFO - 🛒 Procesando categoría: Snacks
+2025-10-13 19:54:31,298 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/snacks
+2025-10-13 19:54:31,298 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/snacks
+2025-10-13 19:54:31,736 - INFO - ✅ Usando selector '[class*="product"]': 42 elementos
+2025-10-13 19:54:31,739 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 19:54:32,174 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 19:54:32,614 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/snacks
+2025-10-13 19:54:33,052 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/snacks
+2025-10-13 19:54:33,497 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/snacks
+2025-10-13 19:54:33,939 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/snacks
+2025-10-13 19:54:34,416 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:34,888 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:35,413 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:35,871 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 19:54:35,891 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 19:54:35,891 - INFO - 🎉 Total productos en Snacks: 13
+2025-10-13 19:54:35,891 - INFO - ✅ Snacks: 13 productos
+2025-10-13 19:54:37,891 - INFO - 
+📂 CATEGORÍA 9/9: Temporada
+2025-10-13 19:54:37,892 - INFO - --------------------------------------------------
+2025-10-13 19:54:37,893 - INFO - 🛒 Procesando categoría: Temporada
+2025-10-13 19:54:37,894 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/temporada
+2025-10-13 19:54:37,894 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/temporada
+2025-10-13 19:54:38,328 - INFO - ✅ Usando selector '[class*="product"]': 44 elementos
+2025-10-13 19:54:38,332 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 19:54:38,778 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 19:54:39,183 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/temporada
+2025-10-13 19:54:39,620 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/temporada
+2025-10-13 19:54:40,046 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/temporada
+2025-10-13 19:54:40,512 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/temporada
+2025-10-13 19:54:41,034 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:41,506 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:41,962 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 19:54:42,423 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 19:54:42,445 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 19:54:42,446 - INFO - 🎉 Total productos en Temporada: 13
+2025-10-13 19:54:42,446 - INFO - ✅ Temporada: 13 productos
+2025-10-13 19:54:44,446 - INFO - 
+🎉 SCRAPING COMPLETADO!
+2025-10-13 19:54:44,446 - INFO - 📊 Total productos extraídos: 117
+2025-10-13 19:54:44,486 - INFO - 💾 CSV guardado: products_extraction\colombina_productos_20251013_195444.csv
+2025-10-13 19:54:44,487 - INFO - 📊 Filas: 117, Columnas: 10
+2025-10-13 19:54:46,076 - INFO - 📈 Excel guardado: products_extraction\colombina_productos_20251013_195444.xlsx
+2025-10-13 19:54:46,077 - INFO - 📋 Reporte guardado: products_extraction\reporte_scraping.md
+2025-10-13 20:01:24,478 - INFO - 🚀 INICIANDO SCRAPING DE PRODUCTOS POR CATEGORÍAS
+2025-10-13 20:01:24,479 - INFO - ============================================================
+2025-10-13 20:01:24,479 - INFO - 📂 Extrayendo categorías de productos...
+2025-10-13 20:01:24,480 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 20:01:25,403 - INFO - ✅ Encontradas 9 categorías
+2025-10-13 20:01:25,403 - INFO -    1. Café → https://colombina.com/co-es/product/category/cafe
+2025-10-13 20:01:25,404 - INFO -    2. Chocolatería → https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 20:01:25,404 - INFO -    3. Dulces → https://colombina.com/co-es/product/category/dulceria
+2025-10-13 20:01:25,404 - INFO -    4. Enlatados de Pescado → https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 20:01:25,404 - INFO -    5. Galletas → https://colombina.com/co-es/product/category/galleteria
+2025-10-13 20:01:25,404 - INFO -    6. Helados → https://colombina.com/co-es/product/category/helados
+2025-10-13 20:01:25,404 - INFO -    7. Salsas y Aderezos → https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 20:01:25,404 - INFO -    8. Snacks → https://colombina.com/co-es/product/category/snacks
+2025-10-13 20:01:25,404 - INFO -    9. Temporada → https://colombina.com/co-es/product/category/temporada
+2025-10-13 20:01:25,405 - INFO - 
+📂 CATEGORÍA 1/9: Café
+2025-10-13 20:01:25,405 - INFO - --------------------------------------------------
+2025-10-13 20:01:25,405 - INFO - 🛒 Procesando categoría: Café
+2025-10-13 20:01:25,405 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/cafe
+2025-10-13 20:01:25,405 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/cafe
+2025-10-13 20:01:25,689 - INFO - ✅ Usando selector '[class*="product"]': 38 elementos
+2025-10-13 20:01:25,695 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 20:01:26,213 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 20:01:26,563 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/cafe
+2025-10-13 20:01:26,885 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/cafe
+2025-10-13 20:01:27,214 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/cafe
+2025-10-13 20:01:27,564 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/cafe
+2025-10-13 20:01:27,976 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:28,412 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:28,757 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:29,065 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 20:01:29,092 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 20:01:29,093 - INFO - 🎉 Total productos en Café: 13
+2025-10-13 20:01:29,093 - INFO - ✅ Café: 13 productos
+2025-10-13 20:01:31,093 - INFO - 
+📂 CATEGORÍA 2/9: Chocolatería
+2025-10-13 20:01:31,094 - INFO - --------------------------------------------------
+2025-10-13 20:01:31,094 - INFO - 🛒 Procesando categoría: Chocolatería
+2025-10-13 20:01:31,094 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 20:01:31,094 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 20:01:31,543 - INFO - ✅ Usando selector '[class*="product"]': 52 elementos
+2025-10-13 20:01:31,546 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 20:01:32,093 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 20:01:32,544 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 20:01:32,959 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 20:01:33,369 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 20:01:33,777 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 20:01:34,257 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:34,668 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:34,972 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:35,293 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 20:01:35,315 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 20:01:35,316 - INFO - 🎉 Total productos en Chocolatería: 13
+2025-10-13 20:01:35,316 - INFO - ✅ Chocolatería: 13 productos
+2025-10-13 20:01:37,317 - INFO - 
+📂 CATEGORÍA 3/9: Dulces
+2025-10-13 20:01:37,318 - INFO - --------------------------------------------------
+2025-10-13 20:01:37,318 - INFO - 🛒 Procesando categoría: Dulces
+2025-10-13 20:01:37,318 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 20:01:37,319 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 20:01:37,735 - INFO - ✅ Usando selector '[class*="product"]': 60 elementos
+2025-10-13 20:01:37,738 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 20:01:38,117 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 20:01:38,433 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 20:01:38,780 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 20:01:39,122 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 20:01:39,453 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 20:01:39,824 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:40,131 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:40,467 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:40,773 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 20:01:40,797 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 20:01:40,798 - INFO - 🎉 Total productos en Dulces: 13
+2025-10-13 20:01:40,800 - INFO - ✅ Dulces: 13 productos
+2025-10-13 20:01:42,800 - INFO - 
+📂 CATEGORÍA 4/9: Enlatados de Pescado
+2025-10-13 20:01:42,801 - INFO - --------------------------------------------------
+2025-10-13 20:01:42,801 - INFO - 🛒 Procesando categoría: Enlatados de Pescado
+2025-10-13 20:01:42,802 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 20:01:42,802 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 20:01:43,226 - INFO - ✅ Usando selector '[class*="product"]': 40 elementos
+2025-10-13 20:01:43,229 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 20:01:43,673 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 20:01:44,153 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 20:01:44,582 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 20:01:44,995 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 20:01:45,421 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 20:01:45,841 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:46,273 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:46,731 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:47,177 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 20:01:47,197 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 20:01:47,197 - INFO - 🎉 Total productos en Enlatados de Pescado: 13
+2025-10-13 20:01:47,197 - INFO - ✅ Enlatados de Pescado: 13 productos
+2025-10-13 20:01:49,198 - INFO - 
+📂 CATEGORÍA 5/9: Galletas
+2025-10-13 20:01:49,198 - INFO - --------------------------------------------------
+2025-10-13 20:01:49,198 - INFO - 🛒 Procesando categoría: Galletas
+2025-10-13 20:01:49,199 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 20:01:49,199 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 20:01:49,595 - INFO - ✅ Usando selector '[class*="product"]': 50 elementos
+2025-10-13 20:01:49,597 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 20:01:49,954 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 20:01:50,268 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 20:01:50,586 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 20:01:50,918 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 20:01:51,238 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 20:01:51,568 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:51,863 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:52,167 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:52,470 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 20:01:52,491 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 20:01:52,492 - INFO - 🎉 Total productos en Galletas: 13
+2025-10-13 20:01:52,492 - INFO - ✅ Galletas: 13 productos
+2025-10-13 20:01:54,494 - INFO - 
+📂 CATEGORÍA 6/9: Helados
+2025-10-13 20:01:54,494 - INFO - --------------------------------------------------
+2025-10-13 20:01:54,495 - INFO - 🛒 Procesando categoría: Helados
+2025-10-13 20:01:54,496 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/helados
+2025-10-13 20:01:54,496 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/helados
+2025-10-13 20:01:54,943 - INFO - ✅ Usando selector '[class*="product"]': 54 elementos
+2025-10-13 20:01:54,947 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 20:01:55,309 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 20:01:55,628 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/helados
+2025-10-13 20:01:55,944 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/helados
+2025-10-13 20:01:56,272 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/helados
+2025-10-13 20:01:56,596 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/helados
+2025-10-13 20:01:56,919 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:57,233 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:57,546 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:01:57,875 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 20:01:57,899 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 20:01:57,899 - INFO - 🎉 Total productos en Helados: 13
+2025-10-13 20:01:57,900 - INFO - ✅ Helados: 13 productos
+2025-10-13 20:01:59,900 - INFO - 
+📂 CATEGORÍA 7/9: Salsas y Aderezos
+2025-10-13 20:01:59,900 - INFO - --------------------------------------------------
+2025-10-13 20:01:59,901 - INFO - 🛒 Procesando categoría: Salsas y Aderezos
+2025-10-13 20:01:59,901 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 20:01:59,901 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 20:02:00,294 - INFO - ✅ Usando selector '[class*="product"]': 80 elementos
+2025-10-13 20:02:00,297 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 20:02:00,651 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 20:02:00,984 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 20:02:01,311 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 20:02:01,634 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 20:02:01,955 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 20:02:02,348 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:02:02,689 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:02:02,994 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:02:03,311 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 20:02:03,333 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 20:02:03,333 - INFO - 🎉 Total productos en Salsas y Aderezos: 13
+2025-10-13 20:02:03,333 - INFO - ✅ Salsas y Aderezos: 13 productos
+2025-10-13 20:02:05,334 - INFO - 
+📂 CATEGORÍA 8/9: Snacks
+2025-10-13 20:02:05,334 - INFO - --------------------------------------------------
+2025-10-13 20:02:05,334 - INFO - 🛒 Procesando categoría: Snacks
+2025-10-13 20:02:05,334 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/snacks
+2025-10-13 20:02:05,335 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/snacks
+2025-10-13 20:02:05,785 - INFO - ✅ Usando selector '[class*="product"]': 42 elementos
+2025-10-13 20:02:05,788 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 20:02:06,248 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 20:02:06,640 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/snacks
+2025-10-13 20:02:07,044 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/snacks
+2025-10-13 20:02:07,454 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/snacks
+2025-10-13 20:02:07,871 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/snacks
+2025-10-13 20:02:08,311 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:02:08,752 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:02:09,064 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:02:09,425 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 20:02:09,452 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 20:02:09,452 - INFO - 🎉 Total productos en Snacks: 13
+2025-10-13 20:02:09,453 - INFO - ✅ Snacks: 13 productos
+2025-10-13 20:02:11,453 - INFO - 
+📂 CATEGORÍA 9/9: Temporada
+2025-10-13 20:02:11,453 - INFO - --------------------------------------------------
+2025-10-13 20:02:11,454 - INFO - 🛒 Procesando categoría: Temporada
+2025-10-13 20:02:11,454 - INFO - 📄 Página 1: https://colombina.com/co-es/product/category/temporada
+2025-10-13 20:02:11,454 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/temporada
+2025-10-13 20:02:11,882 - INFO - ✅ Usando selector '[class*="product"]': 44 elementos
+2025-10-13 20:02:11,885 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product
+2025-10-13 20:02:12,396 - INFO - 🌐 Solicitando: https://colombina.com/co-es/
+2025-10-13 20:02:12,809 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/temporada
+2025-10-13 20:02:13,220 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/temporada
+2025-10-13 20:02:13,701 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/temporada
+2025-10-13 20:02:14,180 - INFO - 🌐 Solicitando: https://colombina.com/co-es/product/category/temporada
+2025-10-13 20:02:14,609 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:02:14,929 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:02:15,281 - INFO - 🌐 Solicitando: https://colombina.com/co-es
+2025-10-13 20:02:15,631 - INFO - 📦 Encontrados 13 productos en página 1
+2025-10-13 20:02:15,659 - INFO - ✅ Última página alcanzada: 1
+2025-10-13 20:02:15,659 - INFO - 🎉 Total productos en Temporada: 13
+2025-10-13 20:02:15,659 - INFO - ✅ Temporada: 13 productos
+2025-10-13 20:02:17,660 - INFO - 
+🎉 SCRAPING COMPLETADO!
+2025-10-13 20:02:17,660 - INFO - 📊 Total productos extraídos: 117
+2025-10-13 20:02:17,702 - INFO - 💾 CSV guardado: products_extraction\colombina_productos_20251013_200217.csv
+2025-10-13 20:02:17,703 - INFO - 📊 Filas: 117, Columnas: 10
+2025-10-13 20:02:18,067 - INFO - 📈 Excel guardado: products_extraction\colombina_productos_20251013_200217.xlsx
+2025-10-13 20:02:18,068 - INFO - 📋 Reporte guardado: products_extraction\reporte_scraping.md

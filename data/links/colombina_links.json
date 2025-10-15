@@ -1,0 +1,2653 @@
+{
+  "extraction_date": "2025-10-13T11:37:35.591879",
+  "base_url": "https://colombina.com/co-es",
+  "total_links": 294,
+  "links": [
+    {
+      "url": "https://colombina.com/co-es/product/category/galleteria",
+      "text": "Galletas",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581686"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/la-constancia",
+      "text": "La\n                              Constancia",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582176"
+    },
+    {
+      "url": "https://colombina.com/co-es/blog/detail/283/el-amor-prohibido-mas-esperado-colombina-y-ramo-lanzan-el-helado-de-chocoramo",
+      "text": "",
+      "title": "",
+      "class": "btn--view",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585326"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/snow-mint",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585169"
+    },
+    {
+      "url": "https://colombina.com/co-es/blog/detail/281/coffee-delight-reta-al-campeon-mundial-de-baristas-a-preparar-un-cappuccino-en-formato-miniatura",
+      "text": "",
+      "title": "",
+      "class": "btn--view",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585345"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/mordisquetas",
+      "text": "Mordisquetas",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580862"
+    },
+    {
+      "url": "https://colombina.com/co-es/quienes-somos/plantas-de-produccion",
+      "text": "Plantas de\n                          Producción",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582712"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/tentazione",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585207"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/maxilatto",
+      "text": "Maxilatto",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582238"
+    },
+    {
+      "url": "https://colombina.com/co-es",
+      "text": "Nosotros",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582644"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/ponky",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584213"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/piazza",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585036"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/robin-hood",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585111"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/xtime",
+      "text": "Xtime",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581178"
+    },
+    {
+      "url": "https://colombina.com/co-es/linea-etica",
+      "text": "Línea Ética",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585621"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/max-coco",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583823"
+    },
+    {
+      "url": "https://colombina.com/co-es/quienes-somos/historia",
+      "text": "Historia",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581257"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/mordisquetas",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584981"
+    },
+    {
+      "url": "https://colombina.com/co-es/contactanos/trabaja-con-nosotros",
+      "text": "Trabaja con Nosotros",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585994"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/cafe-buendia",
+      "text": "Café Buendía",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580249"
+    },
+    {
+      "url": "https://colombina.com/dxp/assets/css/style.css",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "stylesheet",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579529"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/max",
+      "text": "Max",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580746"
+    },
+    {
+      "url": "https://colombina.com/co-es/inversionistas",
+      "text": "Inversionistas",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579711"
+    },
+    {
+      "url": "https://colombina.com/co-es/gestion-de-sostenibilidad",
+      "text": "Gestión\n                          de\n                          Sostenibilidad",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582852"
+    },
+    {
+      "url": "https://colombina.com/dxp/assets/css/select2.min.css",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "stylesheet",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579479"
+    },
+    {
+      "url": "https://colombina.com/dxp/assets/css/intlTelInput.css",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "stylesheet",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579503"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/maxilatto",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583967"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/brinky",
+      "text": "Brinky",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580216"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/capri",
+      "text": "Capri",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580282"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/capri",
+      "text": "Capri",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581902"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/muuu",
+      "text": "Muuu",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582337"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/fruly",
+      "text": "Fruly",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580552"
+    },
+    {
+      "url": "https://colombina.com/co-es/proveedores",
+      "text": "Proveedores",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585920"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/quimbaya",
+      "text": "Quimbaya",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582433"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/max-coco",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584868"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/coffee-delight",
+      "text": "Coffee\n                              Delight",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582000"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/chocolateria",
+      "text": "Chocolatería",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581624"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/grissly",
+      "text": "Grissly",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580641"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/robin-hood",
+      "text": "Robin Hood",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582453"
+    },
+    {
+      "url": "https://colombina.com/co-es",
+      "text": "Marcas",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581783"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/ponky",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585074"
+    },
+    {
+      "url": "https://colombina.com/co-es/proveedores",
+      "text": "Proveedores",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579741"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/splot",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585188"
+    },
+    {
+      "url": "https://colombina.com/co-es/energia",
+      "text": "Energía",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582733"
+    },
+    {
+      "url": "http://stage.colombina.com//uploads/legal/Colombina_politica-de-cookies.pdf",
+      "text": "Política de Cookies",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.586115"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/colombina-100",
+      "text": "Colombina 100%",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580489"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/moments",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584961"
+    },
+    {
+      "url": "javascript:void(0)",
+      "text": "Páginas",
+      "title": "",
+      "class": "tag-inside position-relative",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.586254"
+    },
+    {
+      "url": "javascript:void(0)",
+      "text": "Acepto cookies",
+      "title": "",
+      "class": "btn-solid cooki_accept",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583072"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/fruly",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583564"
+    },
+    {
+      "url": "https://colombina.com/co-es/blog/detail/285/que-pasa-cuando-la-chupeta-con-chicle-mas-famosa-y-la-gaseosa-mas-querida-de-colombia-se-cruzan",
+      "text": "",
+      "title": "",
+      "class": "btn--view",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585307"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/bridge",
+      "text": "Bridge",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580183"
+    },
+    {
+      "url": "https://colombina.com/co-es/sostenibilidad",
+      "text": "Destacados",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585641"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/cafe-buendia",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584503"
+    },
+    {
+      "url": "javascript:void(0)",
+      "text": "Blog",
+      "title": "",
+      "class": "tag-inside position-relative",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.586217"
+    },
+    {
+      "url": "https://colombina.com/co-es/clientes",
+      "text": "Clientes",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585961"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/millows",
+      "text": "Millows",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580825"
+    },
+    {
+      "url": "https://colombina.com/co-es/",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579677"
+    },
+    {
+      "url": "https://colombina.com/co-es",
+      "text": "Sostenibilidad",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582792"
+    },
+    {
+      "url": "https://colombina.com/co-es/energia",
+      "text": "Energía",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585578"
+    },
+    {
+      "url": "https://colombina.com/product",
+      "text": "Ver productos",
+      "title": "",
+      "class": "btn-view-more",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581217"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/colombina-100",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583506"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/menta-helada",
+      "text": "Menta Helada",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580806"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/snake",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585150"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/kick-back",
+      "text": "Kick",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580671"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/max",
+      "text": "Max",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582196"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/van-camps",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585244"
+    },
+    {
+      "url": "https://colombina.com/co-es/contactanos",
+      "text": "Contáctanos",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582975"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/crakenas",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584691"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/colombina",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584635"
+    },
+    {
+      "url": "https://colombina.com/blog",
+      "text": "Noticias",
+      "title": "",
+      "class": "nav-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581475"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/grissly",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584792"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/tipitin",
+      "text": "Tipitin",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581119"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/dulceria",
+      "text": "Ver productos",
+      "title": "",
+      "class": "view-product-btn",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583170"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/crakenas",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583527"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/amazon",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584427"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/bon-bon-bum",
+      "text": "Bon Bon Bum",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581822"
+    },
+    {
+      "url": "https://colombina.com/co-es/product",
+      "text": "Ver todos",
+      "title": "",
+      "class": "btn-see-all",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583228"
+    },
+    {
+      "url": "https://colombina.com/co-es/informacion-legal",
+      "text": "Información Legal",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581314"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/tentazione",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584348"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/cafe",
+      "text": "Café",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579834"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/colombina-100",
+      "text": "Colombina\n                              100%",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582040"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/la-constancia",
+      "text": "La Constancia",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580714"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/amazon",
+      "text": "Amazon",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581803"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/piazza",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584174"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/coffee-delight",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584617"
+    },
+    {
+      "url": "https://colombina.com/co-es/sostenibilidad/estrategia",
+      "text": "Estrategia",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582832"
+    },
+    {
+      "url": "https://colombina.com/co-es/blog/detail/277/colombina-y-tajin-presentan-nuevo-remix-bon-bon-bum-x-tajin-la-fusion-que-internet-hizo-realidad",
+      "text": "",
+      "title": "",
+      "class": "btn--view",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585363"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/pirulito",
+      "text": "Pirulito",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582394"
+    },
+    {
+      "url": "https://colombina.com/co-es/quienes-somos/plantas-de-produccion",
+      "text": "Plantas de Producción",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585558"
+    },
+    {
+      "url": "https://colombina.com/co-es/login",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579801"
+    },
+    {
+      "url": "https://colombina.com/co-es/politica-de-tratamiento-de-datos-personales",
+      "text": "Políticas de Protección de datos personales",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.586084"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/quimbaya",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584232"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/kick-back",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584811"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/choco-disk",
+      "text": "Choco Disk",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580345"
+    },
+    {
+      "url": "https://colombina.com/co-es/informacion-legal",
+      "text": "Información Legal",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585599"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/dulceria",
+      "text": "Dulces",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581645"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/chupileta",
+      "text": "Chupileta",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581980"
+    },
+    {
+      "url": "https://colombina.com/co-es/sostenibilidad/reportes",
+      "text": "Reportes",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585723"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/muuu",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584134"
+    },
+    {
+      "url": "http://stage.colombina.com//uploads/legal/Colombina_terminos-y-condiciones.pdf",
+      "text": "Términos y Condiciones",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.586146"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/pirulito",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584194"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/snacky",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584271"
+    },
+    {
+      "url": "https://colombina.com/dxp/assets/css/newBlog.css",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "stylesheet",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579598"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/helados",
+      "text": "Ver productos",
+      "title": "",
+      "class": "view-product-btn",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583110"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/van-camps",
+      "text": "Van Camp's",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581159"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/chocmelos",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583394"
+    },
+    {
+      "url": "https://fundacioncolombina.com/",
+      "text": "Fundación Colombina",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585743"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/nucita",
+      "text": "Nucita",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580900"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/piazza",
+      "text": "Piazza",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580919"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/nucita",
+      "text": "Nucita",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582356"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/coffee-delight",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583469"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/enlatados-de-pescado",
+      "text": "Ver productos",
+      "title": "",
+      "class": "view-product-btn",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583209"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/splot",
+      "text": "Splot",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582529"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/chocolateria",
+      "text": "Ver productos",
+      "title": "",
+      "class": "view-product-btn",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583189"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/mini-bum",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584071"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/splot",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584329"
+    },
+    {
+      "url": "https://colombina.com/co-es/linea-etica",
+      "text": "Línea Ética",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582773"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/snacky",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585131"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/snake",
+      "text": "Snake",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581044"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/chocobreak",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584579"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/la-constancia",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584830"
+    },
+    {
+      "url": "https://colombina.com/uploads/legal/Colombina_politica-de-cookies.pdf",
+      "text": "Vea nuestra política de cookies",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583052"
+    },
+    {
+      "url": "https://colombina.com/co-es/",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581533"
+    },
+    {
+      "url": "https://colombina.com/co-es/gestion-de-sostenibilidad",
+      "text": "Gestión de Sostenibilidad",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585685"
+    },
+    {
+      "url": "https://colombina.com/co-es/quienes-somos",
+      "text": "Quiénes Somos",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582664"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/cafe-buendia",
+      "text": "Café Buendía",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581880"
+    },
+    {
+      "url": "https://colombina.com/co-es/linea-etica",
+      "text": "Línea Ética",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581333"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/fruly",
+      "text": "Fruly",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582079"
+    },
+    {
+      "url": "https://colombina.com/co-es/quienes-somos/",
+      "text": "Quiénes Somos",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585519"
+    },
+    {
+      "url": "https://colombina.com/co-es/sostenibilidad/resultados",
+      "text": "Resultados",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585704"
+    },
+    {
+      "url": "https://colombina.com/co-es/promociones",
+      "text": "Promociones",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582625"
+    },
+    {
+      "url": "https://sostenibilidadcolombina.com",
+      "text": "Ver Más",
+      "title": "",
+      "class": "btn--conoce-mas btn btn-white btn-outline-dark mt-3 know-more know-more--two",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583248"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/helados",
+      "text": "Helados",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579994"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/brinky",
+      "text": "Brinky",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581861"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/fun-mix",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583601"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/millows",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584924"
+    },
+    {
+      "url": "https://colombina.com/co-es/proveedores",
+      "text": "Proveedores",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583014"
+    },
+    {
+      "url": "https://colombina.com/promociones",
+      "text": "Ver promociones",
+      "title": "",
+      "class": "view-promotion",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581198"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/enlatados-de-pescado",
+      "text": "Enlatados de pescado",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581665"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/galleteria",
+      "text": "Ver productos",
+      "title": "",
+      "class": "view-product-btn",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583129"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/grissly",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583622"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/muuu",
+      "text": "Muuu",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580881"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/van-camps",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584386"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/chupileta",
+      "text": "Chupileta",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580399"
+    },
+    {
+      "url": "https://colombina.com//uploads/legal/Aviso%20de%20privacidad.pdf",
+      "text": "Aviso de Privacidad",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.586178"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/moments",
+      "text": "Moments",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580844"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/fruticas",
+      "text": "Fruticas",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580584"
+    },
+    {
+      "url": "https://colombina.com/co-es/blog",
+      "text": "Noticias",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582934"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/pirulito",
+      "text": "Pirulito",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580945"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/cafe",
+      "text": "Café",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581601"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/kick-back",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583642"
+    },
+    {
+      "url": "https://fundacioncolombina.com",
+      "text": "Fundación Colombina",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582912"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/millows",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584044"
+    },
+    {
+      "url": "https://colombina.com/co-es",
+      "text": "Productos",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581556"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/helados",
+      "text": "Helados",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581706"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/bon-bon-bum",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583299"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/snacks",
+      "text": "Snacks",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581745"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/crakenas",
+      "text": "Crakeñas",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580520"
+    },
+    {
+      "url": "http://colombina.com/blog",
+      "text": "Noticias",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585831"
+    },
+    {
+      "url": "https://colombina.com/co-es/gestion-de-sostenibilidad",
+      "text": "- Gestión de Sostenibilidad",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581397"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/tipitin",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585225"
+    },
+    {
+      "url": "https://colombina.com/co-es/quienes-somos/historia",
+      "text": "Historia",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585539"
+    },
+    {
+      "url": "https://colombina.com/dxp/assets/css/newpage.css",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "stylesheet",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579552"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/chocmelos",
+      "text": "Chocmelos",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581922"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/brinky",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583336"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/cafe-buendia",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583355"
+    },
+    {
+      "url": "javascript:void(0)",
+      "text": "Productos",
+      "title": "",
+      "class": "for-after-sprite position-relative viewSearchcontent",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.586345"
+    },
+    {
+      "url": "javascript:void(0)",
+      "text": "Páginas",
+      "title": "",
+      "class": "for-after-sprite position-relative viewSearchcontent",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.586373"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/colombina-100",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584670"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/capri",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584522"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/crios-colombina-100",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583546"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/maxilatto",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584887"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/xtime",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584408"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/moments",
+      "text": "Moments",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582297"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/snake",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584290"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/choco-disk",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584560"
+    },
+    {
+      "url": "https://colombina.com/index.html",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585458"
+    },
+    {
+      "url": "https://colombina.com/co-es",
+      "text": "Categorías",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581577"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/fun-mix",
+      "text": "Fun Mix",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582118"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/chocobreak",
+      "text": "ChocoBreak",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580372"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/galleteria",
+      "text": "Galletas",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579951"
+    },
+    {
+      "url": "https://colombina.com/co-es/sostenibilidad/resultados",
+      "text": "- Resultados",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581416"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/amazon",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583279"
+    },
+    {
+      "url": "https://colombina.com/co-es/sostenibilidad/estrategia",
+      "text": "Estrategia",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585665"
+    },
+    {
+      "url": "https://colombina.com/co-es/inversionistas",
+      "text": "Inversionistas",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582995"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/crios-colombina-100",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584710"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/robin-hood",
+      "text": "Robin Hood",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581006"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/colombina",
+      "text": "Colombina",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580459"
+    },
+    {
+      "url": "https://colombina.com/co-es/inversionistas",
+      "text": "Inversionistas",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585883"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/snacks",
+      "text": "Snacks",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580051"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/chocobreak",
+      "text": "ChocoBreak",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581960"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/amazon",
+      "text": "Amazon",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580113"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/snow-mint",
+      "text": "Snow Mint",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582510"
+    },
+    {
+      "url": "https://colombina.com/co-es/quienes-somos/historia",
+      "text": "Historia",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582684"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/grissly",
+      "text": "Grissly",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582137"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/nucita",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584154"
+    },
+    {
+      "url": "https://fundacioncolombina.com",
+      "text": "- Fundación Colombina",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581455"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/fun-mix",
+      "text": "Fun Mix",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580613"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/tentazione",
+      "text": "Tentazione",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581100"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/crakenas",
+      "text": "Crakeñas",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582060"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/menta-helada",
+      "text": "Menta Helada",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582257"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/colombina",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583487"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/bon-bon-bum",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584446"
+    },
+    {
+      "url": "https://colombina.com/co-es/sostenibilidad/reportes",
+      "text": "Reportes",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582891"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/chocolateria",
+      "text": "Chocolatería",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579865"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/kick-back",
+      "text": "Kick Back",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582157"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/capri",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583373"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/chocobreak",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583431"
+    },
+    {
+      "url": "https://colombina.com/co-es/contactanos/trabaja-con-nosotros",
+      "text": "Trabaja con Nosotros",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582955"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/max",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583692"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/robin-hood",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584252"
+    },
+    {
+      "url": "https://colombina.com/co-es/contactanos",
+      "text": "Contáctanos",
+      "title": "",
+      "class": "nav-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581513"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/choco-disk",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583413"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/chupileta",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584598"
+    },
+    {
+      "url": "https://colombina.com/co-es/contactanos/trabaja-con-nosotros",
+      "text": "Trabaja con Nosotros",
+      "title": "",
+      "class": "nav-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581494"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/nucita",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585018"
+    },
+    {
+      "url": "https://colombina.com/co-es/quienes-somos",
+      "text": "Quiénes Somos",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581238"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/ponky",
+      "text": "Ponky",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580967"
+    },
+    {
+      "url": "https://colombina.com/dxp/assets/css/owl.theme.default.min.css",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "stylesheet",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579452"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/maxilatto",
+      "text": "Maxilatto",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580787"
+    },
+    {
+      "url": "https://colombina.com/co-es/sostenibilidad",
+      "text": "- Destacados",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581353"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/chocmelos",
+      "text": "Chocmelos",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580315"
+    },
+    {
+      "url": "https://colombina.com/co-es/energia",
+      "text": "Energía",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581295"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/xtime",
+      "text": "Xtime",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582606"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/dulceria",
+      "text": "Dulces",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579892"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/coffee-delight",
+      "text": "Coffee Delight",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580429"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/salsas-y-conservas",
+      "text": "Ver productos",
+      "title": "",
+      "class": "view-product-btn",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583150"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/choco-disk",
+      "text": "Choco Disk",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581941"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/twist",
+      "text": "Twist",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581140"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/max",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584849"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/bridge",
+      "text": "Bridge",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581842"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/menta-helada",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584906"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/bon-bon-bum",
+      "text": "Bon Bon Bum",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580149"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/pirulito",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585055"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/chocmelos",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584541"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/xtime",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585263"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/snow-mint",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584310"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/snacky",
+      "text": "Snacky",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582472"
+    },
+    {
+      "url": "https://colombina.com/dxp/assets/css/newHome.css",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "stylesheet",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579576"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/quimbaya",
+      "text": "Quimbaya",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580986"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/temporada",
+      "text": "Temporada",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581765"
+    },
+    {
+      "url": "https://colombina.com/co-es/sostenibilidad",
+      "text": "Destacados",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582812"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/ponky",
+      "text": "Ponky",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582414"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/la-constancia",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583663"
+    },
+    {
+      "url": "https://colombina.com/co-es/contactanos/lineas-de-atencion",
+      "text": "Líneas de atención",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.586024"
+    },
+    {
+      "url": "javascript:void(0)",
+      "text": "",
+      "title": "",
+      "class": "close-sign for-sprite-call cooki_cancel",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583089"
+    },
+    {
+      "url": "https://colombina.com/dxp/assets/css/owl.carousel.min.css",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "stylesheet",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579424"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/van-camps",
+      "text": "Van Camp's",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582586"
+    },
+    {
+      "url": "https://colombina.com/co-es/informacion-legal",
+      "text": "Información Legal",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582753"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/moments",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584093"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/mordisquetas",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584114"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/colombina",
+      "text": "Colombina",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582020"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/fun-mix",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584768"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/snow-mint",
+      "text": "Snow Mint",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581063"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/snacky",
+      "text": "Snacky",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581025"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/muuu",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584999"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/mordisquetas",
+      "text": "Mordisquetas",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582318"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/chupileta",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583450"
+    },
+    {
+      "url": "https://colombina.com/dxp/assets/css/bootstrap.css",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "stylesheet",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579386"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/max-coco",
+      "text": "Max Coco",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582216"
+    },
+    {
+      "url": "https://colombina.com/dxp/assets/images/favicon.png",
+      "text": "",
+      "title": "",
+      "class": "",
+      "rel": "icon",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579260"
+    },
+    {
+      "url": "https://colombina.com/co-es/sostenibilidad/estrategia",
+      "text": "- Estrategia",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581376"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/millows",
+      "text": "Millows",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582277"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/piazza",
+      "text": "Piazza",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582375"
+    },
+    {
+      "url": "https://colombina.com/co-es/quienes-somos/plantas-de-produccion",
+      "text": "Plantas de Producción",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581276"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/snake",
+      "text": "Snake",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582491"
+    },
+    {
+      "url": "https://colombina.com/co-es/sostenibilidad/resultados",
+      "text": "Resultados",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582872"
+    },
+    {
+      "url": "https://colombina.com/co-es/clientes",
+      "text": "Clientes",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583033"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/menta-helada",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584014"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/enlatados-de-pescado",
+      "text": "Enlatados de Pescado",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579922"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/fruly",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584730"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/fruticas",
+      "text": "Fruticas",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582098"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/tentazione",
+      "text": "Tentazione",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582548"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/tipitin",
+      "text": "Tipitin",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.582567"
+    },
+    {
+      "url": "javascript:void(0)",
+      "text": "Artículos de Blog",
+      "title": "",
+      "class": "for-after-sprite position-relative viewSearchcontent",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.586318"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/fruticas",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583583"
+    },
+    {
+      "url": "https://colombina.com/co-es/clientes",
+      "text": "Clientes",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.579770"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/brinky",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584484"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/bridge",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.583318"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/tipitin",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584367"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/bridge",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584465"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/splot",
+      "text": "Splot",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581082"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/max-coco",
+      "text": "Max Coco",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580768"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/fruticas",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584749"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/mini-bum",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.584943"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/temporada",
+      "text": "Temporada",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580079"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/brand/quimbaya",
+      "text": "",
+      "title": "",
+      "class": "position-absolute full-box-link",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585092"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/salsas-y-conservas",
+      "text": "Salsas y Aderezos",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.580023"
+    },
+    {
+      "url": "https://colombina.com/co-es/sostenibilidad/reportes",
+      "text": "- Reportes",
+      "title": "",
+      "class": "dropdown-item",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581435"
+    },
+    {
+      "url": "http://colombina.com/co-es/preguntas-frecuentes",
+      "text": "Preguntas Frecuentes",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.586054"
+    },
+    {
+      "url": "https://colombina.com/co-es/product/category/salsas-y-conservas",
+      "text": "Salsas y\n                              Aderezos",
+      "title": "",
+      "class": "",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.581726"
+    },
+    {
+      "url": "javascript:void(0)",
+      "text": "Productos",
+      "title": "",
+      "class": "tag-inside position-relative",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.586285"
+    },
+    {
+      "url": "https://colombina.com/uploads/Sostenibilidad/IS_Colombina_2024-vr_web%20(6).pdf",
+      "text": "Ver más",
+      "title": "",
+      "class": "btn-view-more",
+      "rel": "",
+      "found_on": "https://colombina.com/co-es",
+      "timestamp": "2025-10-13T11:37:34.585286"
+    }
+  ]
+}

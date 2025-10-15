@@ -1,0 +1,789 @@
+2025-10-13 14:46:54,478 - INFO - Estructura avanzada creada en: colombina_advanced
+2025-10-13 14:47:09,388 - INFO - Estructura avanzada creada en: colombina_advanced
+2025-10-13 14:50:37,387 - INFO - Estructura avanzada creada en: colombina_advanced
+2025-10-13 14:50:37,387 - INFO - Iniciando Web Scraping AVANZADO Y AGRESIVO...
+2025-10-13 14:50:37,389 - INFO - [CARGA] Enlaces cargados: 4 URLs
+2025-10-13 14:50:37,389 - INFO - [CATEGORIA] externos: 4 URLs
+2025-10-13 14:50:37,393 - INFO - Scraping completo: extraction_date
+2025-10-13 14:50:37,395 - ERROR - Error con requests en extraction_date: Invalid URL 'extraction_date': No scheme supplied. Perhaps you meant https://extraction_date?
+2025-10-13 14:50:37,395 - INFO - Usando Selenium para extraction_date
+2025-10-13 14:50:37,395 - INFO - ====== WebDriver manager ======
+2025-10-13 14:50:38,835 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:50:39,000 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:50:39,124 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:50:40,711 - ERROR - Error con Selenium en extraction_date: Message: invalid argument
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28da6b]
+	(No symbol) [0x0x27da70]
+	(No symbol) [0x0x27c061]
+	(No symbol) [0x0x27c7fb]
+	(No symbol) [0x0x2917ce]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:50:41,216 - INFO - Scraping completo: base_url
+2025-10-13 14:50:41,216 - ERROR - Error con requests en base_url: Invalid URL 'base_url': No scheme supplied. Perhaps you meant https://base_url?
+2025-10-13 14:50:41,216 - INFO - Usando Selenium para base_url
+2025-10-13 14:50:41,216 - INFO - ====== WebDriver manager ======
+2025-10-13 14:50:42,486 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:50:44,743 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:50:44,891 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:50:46,050 - ERROR - Error con Selenium en base_url: Message: invalid argument
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28da6b]
+	(No symbol) [0x0x27da70]
+	(No symbol) [0x0x27c061]
+	(No symbol) [0x0x27c7fb]
+	(No symbol) [0x0x2917ce]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:50:46,554 - INFO - Scraping completo: total_links
+2025-10-13 14:50:46,555 - ERROR - Error con requests en total_links: Invalid URL 'total_links': No scheme supplied. Perhaps you meant https://total_links?
+2025-10-13 14:50:46,555 - INFO - Usando Selenium para total_links
+2025-10-13 14:50:46,555 - INFO - ====== WebDriver manager ======
+2025-10-13 14:50:47,715 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:50:47,842 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:50:47,959 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:50:49,157 - ERROR - Error con Selenium en total_links: Message: invalid argument
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28da6b]
+	(No symbol) [0x0x27da70]
+	(No symbol) [0x0x27c061]
+	(No symbol) [0x0x27c7fb]
+	(No symbol) [0x0x2917ce]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:50:49,660 - INFO - Scraping completo: links
+2025-10-13 14:50:49,660 - ERROR - Error con requests en links: Invalid URL 'links': No scheme supplied. Perhaps you meant https://links?
+2025-10-13 14:50:49,660 - INFO - Usando Selenium para links
+2025-10-13 14:50:49,660 - INFO - ====== WebDriver manager ======
+2025-10-13 14:50:50,879 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:50:51,027 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:50:51,167 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:50:52,370 - ERROR - Error con Selenium en links: Message: invalid argument
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28da6b]
+	(No symbol) [0x0x27da70]
+	(No symbol) [0x0x27c061]
+	(No symbol) [0x0x27c7fb]
+	(No symbol) [0x0x2917ce]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:50:52,875 - INFO - Categoria externos completada: 0/4 exitosos
+2025-10-13 14:50:52,880 - INFO - SCRAPING AVANZADO COMPLETADO!
+2025-10-13 14:51:19,209 - INFO - Estructura avanzada creada en: colombina_advanced
+2025-10-13 14:51:19,210 - INFO - Iniciando Web Scraping AVANZADO Y AGRESIVO...
+2025-10-13 14:51:19,212 - INFO - [CARGA] Enlaces cargados: 4 URLs
+2025-10-13 14:51:19,212 - INFO - [CATEGORIA] externos: 4 URLs
+2025-10-13 14:51:19,217 - INFO - Scraping completo: extraction_date
+2025-10-13 14:51:19,219 - ERROR - Error con requests en extraction_date: Invalid URL 'extraction_date': No scheme supplied. Perhaps you meant https://extraction_date?
+2025-10-13 14:51:19,219 - INFO - Usando Selenium para extraction_date
+2025-10-13 14:51:19,219 - INFO - ====== WebDriver manager ======
+2025-10-13 14:51:20,342 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:51:20,474 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:51:20,585 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:51:21,713 - ERROR - Error con Selenium en extraction_date: Message: invalid argument
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28da6b]
+	(No symbol) [0x0x27da70]
+	(No symbol) [0x0x27c061]
+	(No symbol) [0x0x27c7fb]
+	(No symbol) [0x0x2917ce]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:51:22,217 - INFO - Scraping completo: base_url
+2025-10-13 14:51:22,217 - ERROR - Error con requests en base_url: Invalid URL 'base_url': No scheme supplied. Perhaps you meant https://base_url?
+2025-10-13 14:51:22,218 - INFO - Usando Selenium para base_url
+2025-10-13 14:51:22,218 - INFO - ====== WebDriver manager ======
+2025-10-13 14:51:23,317 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:51:25,498 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:51:25,620 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:51:26,707 - ERROR - Error con Selenium en base_url: Message: invalid argument
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28da6b]
+	(No symbol) [0x0x27da70]
+	(No symbol) [0x0x27c061]
+	(No symbol) [0x0x27c7fb]
+	(No symbol) [0x0x2917ce]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:51:27,210 - INFO - Scraping completo: total_links
+2025-10-13 14:51:27,210 - ERROR - Error con requests en total_links: Invalid URL 'total_links': No scheme supplied. Perhaps you meant https://total_links?
+2025-10-13 14:51:27,211 - INFO - Usando Selenium para total_links
+2025-10-13 14:51:27,211 - INFO - ====== WebDriver manager ======
+2025-10-13 14:51:28,340 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:51:28,456 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:51:28,592 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:51:29,676 - ERROR - Error con Selenium en total_links: Message: invalid argument
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28da6b]
+	(No symbol) [0x0x27da70]
+	(No symbol) [0x0x27c061]
+	(No symbol) [0x0x27c7fb]
+	(No symbol) [0x0x2917ce]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:51:30,178 - INFO - Scraping completo: links
+2025-10-13 14:51:30,179 - ERROR - Error con requests en links: Invalid URL 'links': No scheme supplied. Perhaps you meant https://links?
+2025-10-13 14:51:30,179 - INFO - Usando Selenium para links
+2025-10-13 14:51:30,179 - INFO - ====== WebDriver manager ======
+2025-10-13 14:51:31,340 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:51:31,492 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:51:31,627 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:51:32,748 - ERROR - Error con Selenium en links: Message: invalid argument
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28da6b]
+	(No symbol) [0x0x27da70]
+	(No symbol) [0x0x27c061]
+	(No symbol) [0x0x27c7fb]
+	(No symbol) [0x0x2917ce]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:51:33,251 - INFO - Categoria externos completada: 0/4 exitosos
+2025-10-13 14:51:33,255 - INFO - SCRAPING AVANZADO COMPLETADO!
+2025-10-13 14:52:49,178 - INFO - Estructura avanzada creada en: colombina_advanced
+2025-10-13 14:52:49,179 - INFO - Iniciando Web Scraping AVANZADO Y AGRESIVO...
+2025-10-13 14:52:49,180 - INFO - [CARGA] Enlaces cargados: 294 URLs
+2025-10-13 14:52:49,181 - INFO - [CATEGORIA] institucional: 3 URLs
+2025-10-13 14:52:49,182 - INFO - [CATEGORIA] noticias: 8 URLs
+2025-10-13 14:52:49,182 - INFO - [CATEGORIA] contacto: 6 URLs
+2025-10-13 14:52:49,182 - INFO - [CATEGORIA] otros: 269 URLs
+2025-10-13 14:52:49,183 - INFO - [CATEGORIA] externos: 8 URLs
+2025-10-13 14:52:49,183 - INFO - ===== PROCESANDO NOTICIAS CON ATENCION ESPECIAL =====
+2025-10-13 14:52:49,183 - INFO - PROCESANDO 8 URLs DE NOTICIAS CON CUIDADO ESPECIAL
+2025-10-13 14:52:49,183 - INFO - [NOTICIAS ESPECIAL] 1/8: https://colombina.com/co-es/blog/detail/283/el-amor-prohibido-mas-esperado-colombina-y-ramo-lanzan-el-helado-de-chocoramo
+2025-10-13 14:52:49,183 - INFO - Scraping especial de noticia: https://colombina.com/co-es/blog/detail/283/el-amor-prohibido-mas-esperado-colombina-y-ramo-lanzan-el-helado-de-chocoramo
+2025-10-13 14:52:50,088 - INFO - Datos guardados: colombina_advanced\data\noticias\co-es_blog_detail_283_el-amor-prohibido-mas-esperado-colombina-y-ramo-lanzan-el-helado-de-chocoramo_complete.json
+2025-10-13 14:52:51,092 - INFO - [NOTICIAS ESPECIAL] 2/8: https://colombina.com/co-es/blog/detail/281/coffee-delight-reta-al-campeon-mundial-de-baristas-a-preparar-un-cappuccino-en-formato-miniatura
+2025-10-13 14:52:51,093 - INFO - Scraping especial de noticia: https://colombina.com/co-es/blog/detail/281/coffee-delight-reta-al-campeon-mundial-de-baristas-a-preparar-un-cappuccino-en-formato-miniatura
+2025-10-13 14:52:51,546 - INFO - Datos guardados: colombina_advanced\data\noticias\co-es_blog_detail_281_coffee-delight-reta-al-campeon-mundial-de-baristas-a-preparar-un-cappuccino-en-formato-miniatura_complete.json
+2025-10-13 14:52:52,549 - INFO - [NOTICIAS ESPECIAL] 3/8: https://colombina.com/co-es/blog/detail/285/que-pasa-cuando-la-chupeta-con-chicle-mas-famosa-y-la-gaseosa-mas-querida-de-colombia-se-cruzan
+2025-10-13 14:52:52,549 - INFO - Scraping especial de noticia: https://colombina.com/co-es/blog/detail/285/que-pasa-cuando-la-chupeta-con-chicle-mas-famosa-y-la-gaseosa-mas-querida-de-colombia-se-cruzan
+2025-10-13 14:52:52,941 - INFO - Datos guardados: colombina_advanced\data\noticias\co-es_blog_detail_285_que-pasa-cuando-la-chupeta-con-chicle-mas-famosa-y-la-gaseosa-mas-querida-de-colombia-se-cruzan_complete.json
+2025-10-13 14:52:53,944 - INFO - [NOTICIAS ESPECIAL] 4/8: https://colombina.com/blog
+2025-10-13 14:52:53,944 - INFO - Scraping especial de noticia: https://colombina.com/blog
+2025-10-13 14:52:54,551 - INFO - Datos guardados: colombina_advanced\data\noticias\blog_complete.json
+2025-10-13 14:52:55,553 - INFO - [NOTICIAS ESPECIAL] 5/8: https://colombina.com/co-es/blog/detail/277/colombina-y-tajin-presentan-nuevo-remix-bon-bon-bum-x-tajin-la-fusion-que-internet-hizo-realidad
+2025-10-13 14:52:55,554 - INFO - Scraping especial de noticia: https://colombina.com/co-es/blog/detail/277/colombina-y-tajin-presentan-nuevo-remix-bon-bon-bum-x-tajin-la-fusion-que-internet-hizo-realidad
+2025-10-13 14:52:55,932 - INFO - Datos guardados: colombina_advanced\data\noticias\co-es_blog_detail_277_colombina-y-tajin-presentan-nuevo-remix-bon-bon-bum-x-tajin-la-fusion-que-internet-hizo-realidad_complete.json
+2025-10-13 14:52:56,935 - INFO - [NOTICIAS ESPECIAL] 6/8: https://colombina.com/dxp/assets/css/newBlog.css
+2025-10-13 14:52:56,935 - INFO - Scraping especial de noticia: https://colombina.com/dxp/assets/css/newBlog.css
+2025-10-13 14:52:58,047 - INFO - [NOTICIAS ESPECIAL] 7/8: https://colombina.com/co-es/blog
+2025-10-13 14:52:58,048 - INFO - Scraping especial de noticia: https://colombina.com/co-es/blog
+2025-10-13 14:52:58,523 - INFO - Datos guardados: colombina_advanced\data\noticias\co-es_blog_complete.json
+2025-10-13 14:52:59,526 - INFO - [NOTICIAS ESPECIAL] 8/8: http://colombina.com/blog
+2025-10-13 14:52:59,526 - INFO - Scraping especial de noticia: http://colombina.com/blog
+2025-10-13 14:53:00,412 - INFO - Datos guardados: colombina_advanced\data\noticias\blog_complete.json
+2025-10-13 14:53:01,421 - INFO - Scraping completo: https://colombina.com/co-es/quienes-somos/historia
+2025-10-13 14:53:01,804 - INFO - Datos guardados: colombina_advanced\data\institucional\co-es_quienes-somos_historia_complete.json
+2025-10-13 14:53:03,317 - INFO - Scraping completo: https://colombina.com/co-es/contactanos/trabaja-con-nosotros
+2025-10-13 14:53:03,693 - INFO - Datos guardados: colombina_advanced\data\contacto\co-es_contactanos_trabaja-con-nosotros_complete.json
+2025-10-13 14:53:04,196 - INFO - Scraping completo: https://colombina.com/co-es/contactanos
+2025-10-13 14:53:04,578 - INFO - Datos guardados: colombina_advanced\data\contacto\co-es_contactanos_complete.json
+2025-10-13 14:53:06,587 - INFO - Scraping completo: https://colombina.com/co-es/contactanos/lineas-de-atencion
+2025-10-13 14:53:06,953 - INFO - Datos guardados: colombina_advanced\data\contacto\co-es_contactanos_lineas-de-atencion_complete.json
+2025-10-13 14:53:07,459 - INFO - Scraping completo: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 14:53:07,922 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_category_galleteria_complete.json
+2025-10-13 14:53:08,425 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/la-constancia
+2025-10-13 14:53:08,885 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_la-constancia_complete.json
+2025-10-13 14:53:09,387 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/snow-mint
+2025-10-13 14:53:09,856 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_snow-mint_complete.json
+2025-10-13 14:53:10,359 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/mordisquetas
+2025-10-13 14:53:10,799 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_mordisquetas_complete.json
+2025-10-13 14:53:11,303 - INFO - Scraping completo: https://colombina.com/co-es/quienes-somos/plantas-de-produccion
+2025-10-13 14:53:11,667 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_quienes-somos_plantas-de-produccion_complete.json
+2025-10-13 14:53:12,169 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/tentazione
+2025-10-13 14:53:12,728 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_tentazione_complete.json
+2025-10-13 14:53:13,232 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/maxilatto
+2025-10-13 14:53:13,677 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_maxilatto_complete.json
+2025-10-13 14:53:14,180 - INFO - Scraping completo: https://colombina.com/co-es
+2025-10-13 14:53:14,620 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_complete.json
+2025-10-13 14:53:15,123 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/ponky
+2025-10-13 14:53:15,569 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_ponky_complete.json
+2025-10-13 14:53:16,072 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/piazza
+2025-10-13 14:53:16,545 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_piazza_complete.json
+2025-10-13 14:53:17,048 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/robin-hood
+2025-10-13 14:53:17,486 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_robin-hood_complete.json
+2025-10-13 14:53:17,989 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/xtime
+2025-10-13 14:53:18,583 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_xtime_complete.json
+2025-10-13 14:53:19,086 - INFO - Scraping completo: https://colombina.com/co-es/linea-etica
+2025-10-13 14:53:19,374 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_linea-etica_complete.json
+2025-10-13 14:53:19,878 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/max-coco
+2025-10-13 14:53:20,321 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_max-coco_complete.json
+2025-10-13 14:53:21,327 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/cafe-buendia
+2025-10-13 14:53:21,975 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_cafe-buendia_complete.json
+2025-10-13 14:53:22,478 - INFO - Scraping completo: https://colombina.com/dxp/assets/css/style.css
+2025-10-13 14:53:22,696 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/style.css
+2025-10-13 14:53:23,200 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/max
+2025-10-13 14:53:23,650 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_max_complete.json
+2025-10-13 14:53:24,153 - INFO - Scraping completo: https://colombina.com/co-es/inversionistas
+2025-10-13 14:53:24,503 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_inversionistas_complete.json
+2025-10-13 14:53:25,007 - INFO - Scraping completo: https://colombina.com/co-es/gestion-de-sostenibilidad
+2025-10-13 14:53:25,533 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_gestion-de-sostenibilidad_complete.json
+2025-10-13 14:53:26,037 - INFO - Scraping completo: https://colombina.com/dxp/assets/css/select2.min.css
+2025-10-13 14:53:26,150 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/select2.min.css
+2025-10-13 14:53:26,654 - INFO - Scraping completo: https://colombina.com/dxp/assets/css/intlTelInput.css
+2025-10-13 14:53:26,779 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/intlTelInput.css
+2025-10-13 14:53:27,785 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/brinky
+2025-10-13 14:53:28,270 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_brinky_complete.json
+2025-10-13 14:53:28,772 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/capri
+2025-10-13 14:53:29,220 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_capri_complete.json
+2025-10-13 14:53:30,227 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/muuu
+2025-10-13 14:53:30,683 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_muuu_complete.json
+2025-10-13 14:53:31,186 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/fruly
+2025-10-13 14:53:31,656 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_fruly_complete.json
+2025-10-13 14:53:32,161 - INFO - Scraping completo: https://colombina.com/co-es/proveedores
+2025-10-13 14:53:32,557 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_proveedores_complete.json
+2025-10-13 14:53:33,060 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/quimbaya
+2025-10-13 14:53:33,494 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_quimbaya_complete.json
+2025-10-13 14:53:34,500 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/coffee-delight
+2025-10-13 14:53:34,971 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_coffee-delight_complete.json
+2025-10-13 14:53:35,474 - INFO - Scraping completo: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 14:53:35,919 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_category_chocolateria_complete.json
+2025-10-13 14:53:36,422 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/grissly
+2025-10-13 14:53:36,907 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_grissly_complete.json
+2025-10-13 14:53:39,420 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/splot
+2025-10-13 14:53:39,883 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_splot_complete.json
+2025-10-13 14:53:40,386 - INFO - Scraping completo: https://colombina.com/co-es/energia
+2025-10-13 14:53:40,772 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_energia_complete.json
+2025-10-13 14:53:41,274 - INFO - Scraping completo: http://stage.colombina.com//uploads/legal/Colombina_politica-de-cookies.pdf
+2025-10-13 14:53:42,919 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-10-13 14:53:42,940 - WARNING - Contenido muy corto en http://stage.colombina.com//uploads/legal/Colombina_politica-de-cookies.pdf
+2025-10-13 14:53:43,443 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/colombina-100
+2025-10-13 14:53:43,928 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_colombina-100_complete.json
+2025-10-13 14:53:44,432 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/moments
+2025-10-13 14:53:44,884 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_moments_complete.json
+2025-10-13 14:53:45,890 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/bridge
+2025-10-13 14:53:46,336 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_bridge_complete.json
+2025-10-13 14:53:46,840 - INFO - Scraping completo: https://colombina.com/co-es/sostenibilidad
+2025-10-13 14:53:47,216 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_sostenibilidad_complete.json
+2025-10-13 14:53:48,223 - INFO - Scraping completo: https://colombina.com/co-es/clientes
+2025-10-13 14:53:48,520 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_clientes_complete.json
+2025-10-13 14:53:49,023 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/millows
+2025-10-13 14:53:49,481 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_millows_complete.json
+2025-10-13 14:53:49,984 - INFO - Scraping completo: https://colombina.com/co-es/
+2025-10-13 14:53:50,460 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_complete.json
+2025-10-13 14:53:51,971 - INFO - Scraping completo: https://colombina.com/product
+2025-10-13 14:53:52,605 - INFO - Datos guardados: colombina_advanced\data\otros\product_complete.json
+2025-10-13 14:53:53,613 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/menta-helada
+2025-10-13 14:53:54,060 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_menta-helada_complete.json
+2025-10-13 14:53:54,563 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/snake
+2025-10-13 14:53:55,011 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_snake_complete.json
+2025-10-13 14:53:55,514 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/kick-back
+2025-10-13 14:53:55,971 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_kick-back_complete.json
+2025-10-13 14:53:56,976 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/van-camps
+2025-10-13 14:53:57,444 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_van-camps_complete.json
+2025-10-13 14:53:57,947 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/crakenas
+2025-10-13 14:53:58,400 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_crakenas_complete.json
+2025-10-13 14:53:58,903 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/colombina
+2025-10-13 14:53:59,379 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_colombina_complete.json
+2025-10-13 14:54:00,383 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/tipitin
+2025-10-13 14:54:00,867 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_tipitin_complete.json
+2025-10-13 14:54:01,370 - INFO - Scraping completo: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 14:54:01,817 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_category_dulceria_complete.json
+2025-10-13 14:54:02,823 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/amazon
+2025-10-13 14:54:03,275 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_amazon_complete.json
+2025-10-13 14:54:03,778 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/bon-bon-bum
+2025-10-13 14:54:04,230 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_bon-bon-bum_complete.json
+2025-10-13 14:54:04,734 - INFO - Scraping completo: https://colombina.com/co-es/product
+2025-10-13 14:54:05,209 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_complete.json
+2025-10-13 14:54:05,712 - INFO - Scraping completo: https://colombina.com/co-es/informacion-legal
+2025-10-13 14:54:05,981 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_informacion-legal_complete.json
+2025-10-13 14:54:06,987 - INFO - Scraping completo: https://colombina.com/co-es/product/category/cafe
+2025-10-13 14:54:07,418 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_category_cafe_complete.json
+2025-10-13 14:54:10,433 - INFO - Scraping completo: https://colombina.com/co-es/sostenibilidad/estrategia
+2025-10-13 14:54:10,834 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_sostenibilidad_estrategia_complete.json
+2025-10-13 14:54:11,337 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/pirulito
+2025-10-13 14:54:11,841 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_pirulito_complete.json
+2025-10-13 14:54:12,848 - INFO - Scraping completo: https://colombina.com/co-es/login
+2025-10-13 14:54:13,102 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_login_complete.json
+2025-10-13 14:54:13,605 - INFO - Scraping completo: https://colombina.com/co-es/politica-de-tratamiento-de-datos-personales
+2025-10-13 14:54:13,983 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_politica-de-tratamiento-de-datos-personales_complete.json
+2025-10-13 14:54:15,492 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/choco-disk
+2025-10-13 14:54:15,962 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_choco-disk_complete.json
+2025-10-13 14:54:17,472 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/chupileta
+2025-10-13 14:54:17,932 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_chupileta_complete.json
+2025-10-13 14:54:18,436 - INFO - Scraping completo: https://colombina.com/co-es/sostenibilidad/reportes
+2025-10-13 14:54:18,785 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_sostenibilidad_reportes_complete.json
+2025-10-13 14:54:19,791 - INFO - Scraping completo: http://stage.colombina.com//uploads/legal/Colombina_terminos-y-condiciones.pdf
+2025-10-13 14:54:21,261 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-10-13 14:54:21,286 - WARNING - Contenido muy corto en http://stage.colombina.com//uploads/legal/Colombina_terminos-y-condiciones.pdf
+2025-10-13 14:54:22,293 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/snacky
+2025-10-13 14:54:22,753 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_snacky_complete.json
+2025-10-13 14:54:23,257 - INFO - Scraping completo: https://colombina.com/co-es/product/category/helados
+2025-10-13 14:54:23,696 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_category_helados_complete.json
+2025-10-13 14:54:24,701 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/chocmelos
+2025-10-13 14:54:25,164 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_chocmelos_complete.json
+2025-10-13 14:54:25,668 - INFO - Scraping completo: https://fundacioncolombina.com/
+2025-10-13 14:54:26,381 - INFO - Datos guardados: colombina_advanced\data\otros\page_2085_complete.json
+2025-10-13 14:54:26,884 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/nucita
+2025-10-13 14:54:27,370 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_nucita_complete.json
+2025-10-13 14:54:29,382 - INFO - Scraping completo: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 14:54:29,823 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_category_enlatados-de-pescado_complete.json
+2025-10-13 14:54:31,331 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/mini-bum
+2025-10-13 14:54:31,770 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_mini-bum_complete.json
+2025-10-13 14:54:34,285 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/chocobreak
+2025-10-13 14:54:34,752 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_chocobreak_complete.json
+2025-10-13 14:54:35,758 - INFO - Scraping completo: https://colombina.com/uploads/legal/Colombina_politica-de-cookies.pdf
+2025-10-13 14:54:36,163 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-10-13 14:54:36,182 - WARNING - Contenido muy corto en https://colombina.com/uploads/legal/Colombina_politica-de-cookies.pdf
+2025-10-13 14:54:37,690 - INFO - Scraping completo: https://colombina.com/co-es/quienes-somos
+2025-10-13 14:54:38,070 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_quienes-somos_complete.json
+2025-10-13 14:54:40,079 - INFO - Scraping completo: https://colombina.com/co-es/quienes-somos/
+2025-10-13 14:54:40,465 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_quienes-somos_complete.json
+2025-10-13 14:54:40,969 - INFO - Scraping completo: https://colombina.com/co-es/sostenibilidad/resultados
+2025-10-13 14:54:41,361 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_sostenibilidad_resultados_complete.json
+2025-10-13 14:54:41,863 - INFO - Scraping completo: https://colombina.com/co-es/promociones
+2025-10-13 14:54:42,133 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_promociones_complete.json
+2025-10-13 14:54:42,636 - INFO - Scraping completo: https://sostenibilidadcolombina.com
+2025-10-13 14:54:44,090 - INFO - Datos guardados: colombina_advanced\data\otros\page_2251_complete.json
+2025-10-13 14:54:45,598 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/fun-mix
+2025-10-13 14:54:46,051 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_fun-mix_complete.json
+2025-10-13 14:54:47,559 - INFO - Scraping completo: https://colombina.com/promociones
+2025-10-13 14:54:47,938 - INFO - Datos guardados: colombina_advanced\data\otros\promociones_complete.json
+2025-10-13 14:54:51,480 - INFO - Scraping completo: https://colombina.com//uploads/legal/Aviso%20de%20privacidad.pdf
+2025-10-13 14:54:52,038 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-10-13 14:54:52,083 - WARNING - Contenido muy corto en https://colombina.com//uploads/legal/Aviso%20de%20privacidad.pdf
+2025-10-13 14:54:53,089 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/fruticas
+2025-10-13 14:54:53,567 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_fruticas_complete.json
+2025-10-13 14:54:55,578 - INFO - Scraping completo: https://fundacioncolombina.com
+2025-10-13 14:54:56,113 - INFO - Datos guardados: colombina_advanced\data\otros\page_6526_complete.json
+2025-10-13 14:54:58,629 - INFO - Scraping completo: https://colombina.com/co-es/product/category/snacks
+2025-10-13 14:54:59,075 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_category_snacks_complete.json
+2025-10-13 14:55:01,089 - INFO - Scraping completo: https://colombina.com/dxp/assets/css/newpage.css
+2025-10-13 14:55:01,198 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/newpage.css
+2025-10-13 14:55:04,215 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/crios-colombina-100
+2025-10-13 14:55:04,662 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_crios-colombina-100_complete.json
+2025-10-13 14:55:07,680 - INFO - Scraping completo: https://colombina.com/index.html
+2025-10-13 14:55:08,588 - INFO - Datos guardados: colombina_advanced\data\otros\index_html_complete.json
+2025-10-13 14:55:27,713 - INFO - Scraping completo: https://colombina.com/dxp/assets/css/owl.theme.default.min.css
+2025-10-13 14:55:28,272 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/owl.theme.default.min.css
+2025-10-13 14:55:32,295 - INFO - Scraping completo: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 14:55:32,737 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_category_salsas-y-conservas_complete.json
+2025-10-13 14:55:33,743 - INFO - Scraping completo: https://colombina.com/co-es/product/brand/twist
+2025-10-13 14:55:34,239 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_brand_twist_complete.json
+2025-10-13 14:55:39,268 - INFO - Scraping completo: https://colombina.com/dxp/assets/css/newHome.css
+2025-10-13 14:55:39,369 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/newHome.css
+2025-10-13 14:55:40,374 - INFO - Scraping completo: https://colombina.com/co-es/product/category/temporada
+2025-10-13 14:55:40,860 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_product_category_temporada_complete.json
+2025-10-13 14:55:42,872 - INFO - Scraping completo: https://colombina.com/dxp/assets/css/owl.carousel.min.css
+2025-10-13 14:55:42,976 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/owl.carousel.min.css
+2025-10-13 14:55:49,014 - INFO - Scraping completo: https://colombina.com/dxp/assets/css/bootstrap.css
+2025-10-13 14:55:49,281 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/css/bootstrap.css
+2025-10-13 14:55:50,286 - INFO - Scraping completo: https://colombina.com/dxp/assets/images/favicon.png
+2025-10-13 14:55:50,397 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-10-13 14:55:50,398 - WARNING - Contenido muy corto en https://colombina.com/dxp/assets/images/favicon.png
+2025-10-13 14:56:04,483 - INFO - Scraping completo: http://colombina.com/co-es/preguntas-frecuentes
+2025-10-13 14:56:05,065 - INFO - Datos guardados: colombina_advanced\data\otros\co-es_preguntas-frecuentes_complete.json
+2025-10-13 14:56:06,068 - INFO - Scraping completo: https://colombina.com/uploads/Sostenibilidad/IS_Colombina_2024-vr_web%20(6).pdf
+2025-10-13 14:56:08,951 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-10-13 14:56:09,451 - WARNING - Contenido muy corto en https://colombina.com/uploads/Sostenibilidad/IS_Colombina_2024-vr_web%20(6).pdf
+2025-10-13 14:56:09,959 - INFO - Scraping completo: javascript:void(0)
+2025-10-13 14:56:09,965 - ERROR - Error con requests en javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 14:56:09,966 - INFO - Usando Selenium para javascript:void(0)
+2025-10-13 14:56:09,966 - INFO - ====== WebDriver manager ======
+2025-10-13 14:56:11,286 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:11,455 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:11,577 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:56:12,970 - ERROR - Error con Selenium en javascript:void(0): Message: unknown error: unsupported protocol
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28dc48]
+	(No symbol) [0x0x291700]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:56:13,473 - INFO - Scraping completo: javascript:void(0)
+2025-10-13 14:56:13,474 - ERROR - Error con requests en javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 14:56:13,474 - INFO - Usando Selenium para javascript:void(0)
+2025-10-13 14:56:13,475 - INFO - ====== WebDriver manager ======
+2025-10-13 14:56:14,621 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:16,853 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:16,993 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:56:18,074 - ERROR - Error con Selenium en javascript:void(0): Message: unknown error: unsupported protocol
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28dc48]
+	(No symbol) [0x0x291700]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:56:18,577 - INFO - Scraping completo: javascript:void(0)
+2025-10-13 14:56:18,578 - ERROR - Error con requests en javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 14:56:18,578 - INFO - Usando Selenium para javascript:void(0)
+2025-10-13 14:56:18,578 - INFO - ====== WebDriver manager ======
+2025-10-13 14:56:19,778 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:19,900 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:20,046 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:56:21,107 - ERROR - Error con Selenium en javascript:void(0): Message: unknown error: unsupported protocol
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28dc48]
+	(No symbol) [0x0x291700]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:56:21,611 - INFO - Scraping completo: javascript:void(0)
+2025-10-13 14:56:21,612 - ERROR - Error con requests en javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 14:56:21,612 - INFO - Usando Selenium para javascript:void(0)
+2025-10-13 14:56:21,613 - INFO - ====== WebDriver manager ======
+2025-10-13 14:56:22,807 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:22,935 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:23,070 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:56:24,182 - ERROR - Error con Selenium en javascript:void(0): Message: unknown error: unsupported protocol
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28dc48]
+	(No symbol) [0x0x291700]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:56:24,684 - INFO - Scraping completo: javascript:void(0)
+2025-10-13 14:56:24,685 - ERROR - Error con requests en javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 14:56:24,685 - INFO - Usando Selenium para javascript:void(0)
+2025-10-13 14:56:24,685 - INFO - ====== WebDriver manager ======
+2025-10-13 14:56:25,938 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:26,075 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:26,207 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:56:27,343 - ERROR - Error con Selenium en javascript:void(0): Message: unknown error: unsupported protocol
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28dc48]
+	(No symbol) [0x0x291700]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:56:27,847 - INFO - Scraping completo: javascript:void(0)
+2025-10-13 14:56:27,848 - ERROR - Error con requests en javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 14:56:27,849 - INFO - Usando Selenium para javascript:void(0)
+2025-10-13 14:56:27,849 - INFO - ====== WebDriver manager ======
+2025-10-13 14:56:29,381 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:29,555 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:29,706 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:56:30,961 - ERROR - Error con Selenium en javascript:void(0): Message: unknown error: unsupported protocol
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28dc48]
+	(No symbol) [0x0x291700]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:56:31,464 - INFO - Scraping completo: javascript:void(0)
+2025-10-13 14:56:31,465 - ERROR - Error con requests en javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 14:56:31,465 - INFO - Usando Selenium para javascript:void(0)
+2025-10-13 14:56:31,465 - INFO - ====== WebDriver manager ======
+2025-10-13 14:56:32,923 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:33,080 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:33,216 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:56:34,454 - ERROR - Error con Selenium en javascript:void(0): Message: unknown error: unsupported protocol
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28dc48]
+	(No symbol) [0x0x291700]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:56:34,957 - INFO - Scraping completo: javascript:void(0)
+2025-10-13 14:56:34,958 - ERROR - Error con requests en javascript:void(0): No connection adapters were found for 'javascript:void(0)'
+2025-10-13 14:56:34,958 - INFO - Usando Selenium para javascript:void(0)
+2025-10-13 14:56:34,958 - INFO - ====== WebDriver manager ======
+2025-10-13 14:56:36,428 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:36,576 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 14:56:36,709 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 14:56:37,984 - ERROR - Error con Selenium en javascript:void(0): Message: unknown error: unsupported protocol
+  (Session info: chrome=141.0.7390.66)
+Stacktrace:
+	GetHandleVerifier [0x0x49fea3+66515]
+	GetHandleVerifier [0x0x49fee4+66580]
+	(No symbol) [0x0x28dc48]
+	(No symbol) [0x0x291700]
+	(No symbol) [0x0x31d7f7]
+	(No symbol) [0x0x2fb1cc]
+	(No symbol) [0x0x31cba7]
+	(No symbol) [0x0x2fafc6]
+	(No symbol) [0x0x2cc2ca]
+	(No symbol) [0x0x2cd154]
+	GetHandleVerifier [0x0x6f73d3+2521347]
+	GetHandleVerifier [0x0x6f2353+2500739]
+	GetHandleVerifier [0x0x4c7cf4+229924]
+	GetHandleVerifier [0x0x4b8258+165768]
+	GetHandleVerifier [0x0x4bed0d+193085]
+	GetHandleVerifier [0x0x4a81b8+100072]
+	GetHandleVerifier [0x0x4a8350+100480]
+	GetHandleVerifier [0x0x49260a+11066]
+	BaseThreadInitThunk [0x0x756a5d49+25]
+	RtlInitializeExceptionChain [0x0x776ed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776ed661+561]
+
+2025-10-13 14:56:38,486 - INFO - Categoria externos completada: 0/8 exitosos
+2025-10-13 14:56:38,491 - INFO - SCRAPING AVANZADO COMPLETADO!

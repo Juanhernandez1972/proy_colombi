@@ -1,0 +1,264 @@
+2025-10-13 20:41:16,036 - INFO - Productos esperados: 622
+2025-10-13 20:41:16,036 - INFO - INICIANDO SCRAPING COMPLETO DE PRODUCTOS COLOMBINA
+2025-10-13 20:41:16,036 - INFO - ============================================================
+2025-10-13 20:41:16,037 - INFO - Configurando Chrome driver...
+2025-10-13 20:41:16,037 - INFO - ====== WebDriver manager ======
+2025-10-13 20:41:17,298 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 20:41:17,498 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-13 20:41:17,907 - INFO - Driver [C:\Users\Juan Felipe\.wdm\drivers\chromedriver\win64\141.0.7390.76\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-13 20:41:19,394 - INFO - Driver configurado exitosamente
+2025-10-13 20:41:19,394 - INFO - Iniciando scraping por categorías...
+2025-10-13 20:41:19,395 - INFO - Procesando categoría: Café
+2025-10-13 20:41:19,395 - INFO - Productos esperados: 1
+2025-10-13 20:41:19,395 - INFO - Accediendo a: https://colombina.com/co-es/product/category/cafe
+2025-10-13 20:41:30,598 - INFO - Haciendo scroll para cargar todos los productos...
+2025-10-13 20:41:32,681 - INFO - Scroll completado
+2025-10-13 20:41:32,732 - INFO - Usando selector '[class*="product"]': 212 elementos
+2025-10-13 20:41:32,733 - INFO - Extrayendo datos de 212 productos...
+2025-10-13 20:41:38,944 - INFO - Procesados 10/212 productos
+2025-10-13 20:41:41,936 - INFO - Procesados 20/212 productos
+2025-10-13 20:41:43,700 - INFO - Procesados 30/212 productos
+2025-10-13 20:41:45,637 - INFO - Procesados 40/212 productos
+2025-10-13 20:41:47,561 - INFO - Procesados 50/212 productos
+2025-10-13 20:41:49,417 - INFO - Procesados 60/212 productos
+2025-10-13 20:41:51,298 - INFO - Procesados 70/212 productos
+2025-10-13 20:41:53,046 - INFO - Procesados 80/212 productos
+2025-10-13 20:41:55,018 - INFO - Procesados 90/212 productos
+2025-10-13 20:41:57,513 - INFO - Procesados 100/212 productos
+2025-10-13 20:41:59,605 - INFO - Procesados 110/212 productos
+2025-10-13 20:42:01,579 - INFO - Procesados 120/212 productos
+2025-10-13 20:42:03,706 - INFO - Procesados 130/212 productos
+2025-10-13 20:42:05,271 - INFO - Procesados 140/212 productos
+2025-10-13 20:42:06,999 - INFO - Procesados 150/212 productos
+2025-10-13 20:42:08,671 - INFO - Procesados 160/212 productos
+2025-10-13 20:42:10,533 - INFO - Procesados 170/212 productos
+2025-10-13 20:42:12,544 - INFO - Procesados 180/212 productos
+2025-10-13 20:42:14,273 - INFO - Procesados 190/212 productos
+2025-10-13 20:42:15,940 - INFO - Procesados 200/212 productos
+2025-10-13 20:42:17,668 - INFO - Procesados 210/212 productos
+2025-10-13 20:42:18,018 - INFO - Productos extraídos de Café: 41
+2025-10-13 20:42:20,019 - INFO - Procesando categoría: Chocolatería
+2025-10-13 20:42:20,020 - INFO - Productos esperados: 39
+2025-10-13 20:42:20,020 - INFO - Accediendo a: https://colombina.com/co-es/product/category/chocolateria
+2025-10-13 20:42:23,936 - INFO - Haciendo scroll para cargar todos los productos...
+2025-10-13 20:42:25,970 - INFO - Scroll completado
+2025-10-13 20:42:26,010 - INFO - Usando selector '[class*="product"]': 207 elementos
+2025-10-13 20:42:26,011 - INFO - Extrayendo datos de 207 productos...
+2025-10-13 20:42:27,941 - INFO - Procesados 10/207 productos
+2025-10-13 20:42:30,064 - INFO - Procesados 20/207 productos
+2025-10-13 20:42:31,682 - INFO - Procesados 30/207 productos
+2025-10-13 20:42:33,546 - INFO - Procesados 40/207 productos
+2025-10-13 20:42:35,203 - INFO - Procesados 50/207 productos
+2025-10-13 20:42:36,973 - INFO - Procesados 60/207 productos
+2025-10-13 20:42:38,659 - INFO - Procesados 70/207 productos
+2025-10-13 20:42:40,291 - INFO - Procesados 80/207 productos
+2025-10-13 20:42:41,980 - INFO - Procesados 90/207 productos
+2025-10-13 20:42:43,577 - INFO - Procesados 100/207 productos
+2025-10-13 20:42:45,564 - INFO - Procesados 110/207 productos
+2025-10-13 20:42:47,544 - INFO - Procesados 120/207 productos
+2025-10-13 20:42:49,226 - INFO - Procesados 130/207 productos
+2025-10-13 20:42:50,948 - INFO - Procesados 140/207 productos
+2025-10-13 20:42:52,995 - INFO - Procesados 150/207 productos
+2025-10-13 20:42:54,670 - INFO - Procesados 160/207 productos
+2025-10-13 20:42:56,323 - INFO - Procesados 170/207 productos
+2025-10-13 20:42:58,307 - INFO - Procesados 180/207 productos
+2025-10-13 20:43:00,684 - INFO - Procesados 190/207 productos
+2025-10-13 20:43:02,335 - INFO - Procesados 200/207 productos
+2025-10-13 20:43:03,497 - INFO - Productos extraídos de Chocolatería: 43
+2025-10-13 20:43:05,498 - INFO - Procesando categoría: Dulces
+2025-10-13 20:43:05,498 - INFO - Productos esperados: 155
+2025-10-13 20:43:05,498 - INFO - Accediendo a: https://colombina.com/co-es/product/category/dulceria
+2025-10-13 20:43:11,099 - INFO - Haciendo scroll para cargar todos los productos...
+2025-10-13 20:43:13,119 - INFO - Scroll completado
+2025-10-13 20:43:13,142 - INFO - Usando selector '[class*="product"]': 217 elementos
+2025-10-13 20:43:13,144 - INFO - Extrayendo datos de 217 productos...
+2025-10-13 20:43:14,703 - INFO - Procesados 10/217 productos
+2025-10-13 20:43:16,384 - INFO - Procesados 20/217 productos
+2025-10-13 20:43:17,970 - INFO - Procesados 30/217 productos
+2025-10-13 20:43:19,708 - INFO - Procesados 40/217 productos
+2025-10-13 20:43:21,608 - INFO - Procesados 50/217 productos
+2025-10-13 20:43:23,459 - INFO - Procesados 60/217 productos
+2025-10-13 20:43:25,059 - INFO - Procesados 70/217 productos
+2025-10-13 20:43:26,720 - INFO - Procesados 80/217 productos
+2025-10-13 20:43:28,532 - INFO - Procesados 90/217 productos
+2025-10-13 20:43:30,288 - INFO - Procesados 100/217 productos
+2025-10-13 20:43:31,949 - INFO - Procesados 110/217 productos
+2025-10-13 20:43:33,573 - INFO - Procesados 120/217 productos
+2025-10-13 20:43:35,346 - INFO - Procesados 130/217 productos
+2025-10-13 20:43:37,036 - INFO - Procesados 140/217 productos
+2025-10-13 20:43:38,750 - INFO - Procesados 150/217 productos
+2025-10-13 20:43:40,406 - INFO - Procesados 160/217 productos
+2025-10-13 20:43:42,064 - INFO - Procesados 170/217 productos
+2025-10-13 20:43:43,724 - INFO - Procesados 180/217 productos
+2025-10-13 20:43:45,338 - INFO - Procesados 190/217 productos
+2025-10-13 20:43:46,987 - INFO - Procesados 200/217 productos
+2025-10-13 20:43:48,653 - INFO - Procesados 210/217 productos
+2025-10-13 20:43:49,845 - INFO - Productos extraídos de Dulces: 43
+2025-10-13 20:43:51,847 - INFO - Procesando categoría: Enlatados de Pescado
+2025-10-13 20:43:51,847 - INFO - Productos esperados: 44
+2025-10-13 20:43:51,847 - INFO - Accediendo a: https://colombina.com/co-es/product/category/enlatados-de-pescado
+2025-10-13 20:43:56,665 - INFO - Haciendo scroll para cargar todos los productos...
+2025-10-13 20:43:58,691 - INFO - Scroll completado
+2025-10-13 20:43:58,726 - INFO - Usando selector '[class*="product"]': 227 elementos
+2025-10-13 20:43:58,727 - INFO - Extrayendo datos de 227 productos...
+2025-10-13 20:44:00,278 - INFO - Procesados 10/227 productos
+2025-10-13 20:44:02,039 - INFO - Procesados 20/227 productos
+2025-10-13 20:44:03,689 - INFO - Procesados 30/227 productos
+2025-10-13 20:44:05,318 - INFO - Procesados 40/227 productos
+2025-10-13 20:44:07,093 - INFO - Procesados 50/227 productos
+2025-10-13 20:44:08,716 - INFO - Procesados 60/227 productos
+2025-10-13 20:44:10,366 - INFO - Procesados 70/227 productos
+2025-10-13 20:44:12,090 - INFO - Procesados 80/227 productos
+2025-10-13 20:44:13,720 - INFO - Procesados 90/227 productos
+2025-10-13 20:44:15,324 - INFO - Procesados 100/227 productos
+2025-10-13 20:44:17,024 - INFO - Procesados 110/227 productos
+2025-10-13 20:44:18,636 - INFO - Procesados 120/227 productos
+2025-10-13 20:44:20,636 - INFO - Procesados 130/227 productos
+2025-10-13 20:44:22,713 - INFO - Procesados 140/227 productos
+2025-10-13 20:44:24,562 - INFO - Procesados 150/227 productos
+2025-10-13 20:44:26,720 - INFO - Procesados 160/227 productos
+2025-10-13 20:44:28,645 - INFO - Procesados 170/227 productos
+2025-10-13 20:44:30,523 - INFO - Procesados 180/227 productos
+2025-10-13 20:44:32,224 - INFO - Procesados 190/227 productos
+2025-10-13 20:44:33,959 - INFO - Procesados 200/227 productos
+2025-10-13 20:44:35,816 - INFO - Procesados 210/227 productos
+2025-10-13 20:44:37,550 - INFO - Procesados 220/227 productos
+2025-10-13 20:44:38,731 - INFO - Productos extraídos de Enlatados de Pescado: 43
+2025-10-13 20:44:40,732 - INFO - Procesando categoría: Galletas
+2025-10-13 20:44:40,733 - INFO - Productos esperados: 134
+2025-10-13 20:44:40,733 - INFO - Accediendo a: https://colombina.com/co-es/product/category/galleteria
+2025-10-13 20:44:44,339 - INFO - Haciendo scroll para cargar todos los productos...
+2025-10-13 20:44:46,364 - INFO - Scroll completado
+2025-10-13 20:44:46,393 - INFO - Usando selector '[class*="product"]': 207 elementos
+2025-10-13 20:44:46,393 - INFO - Extrayendo datos de 207 productos...
+2025-10-13 20:44:47,887 - INFO - Procesados 10/207 productos
+2025-10-13 20:44:49,514 - INFO - Procesados 20/207 productos
+2025-10-13 20:44:51,254 - INFO - Procesados 30/207 productos
+2025-10-13 20:44:53,299 - INFO - Procesados 40/207 productos
+2025-10-13 20:44:54,916 - INFO - Procesados 50/207 productos
+2025-10-13 20:44:56,587 - INFO - Procesados 60/207 productos
+2025-10-13 20:44:58,208 - INFO - Procesados 70/207 productos
+2025-10-13 20:45:00,081 - INFO - Procesados 80/207 productos
+2025-10-13 20:45:01,765 - INFO - Procesados 90/207 productos
+2025-10-13 20:45:03,437 - INFO - Procesados 100/207 productos
+2025-10-13 20:45:05,056 - INFO - Procesados 110/207 productos
+2025-10-13 20:45:06,785 - INFO - Procesados 120/207 productos
+2025-10-13 20:45:08,470 - INFO - Procesados 130/207 productos
+2025-10-13 20:45:10,184 - INFO - Procesados 140/207 productos
+2025-10-13 20:45:11,898 - INFO - Procesados 150/207 productos
+2025-10-13 20:45:13,657 - INFO - Procesados 160/207 productos
+2025-10-13 20:45:15,327 - INFO - Procesados 170/207 productos
+2025-10-13 20:45:17,050 - INFO - Procesados 180/207 productos
+2025-10-13 20:45:18,711 - INFO - Procesados 190/207 productos
+2025-10-13 20:45:20,365 - INFO - Procesados 200/207 productos
+2025-10-13 20:45:21,847 - INFO - Productos extraídos de Galletas: 43
+2025-10-13 20:45:23,848 - INFO - Procesando categoría: Helados
+2025-10-13 20:45:23,849 - INFO - Productos esperados: 67
+2025-10-13 20:45:23,849 - INFO - Accediendo a: https://colombina.com/co-es/product/category/helados
+2025-10-13 20:45:27,386 - INFO - Haciendo scroll para cargar todos los productos...
+2025-10-13 20:45:29,417 - INFO - Scroll completado
+2025-10-13 20:45:29,442 - INFO - Usando selector '[class*="product"]': 210 elementos
+2025-10-13 20:45:29,442 - INFO - Extrayendo datos de 210 productos...
+2025-10-13 20:45:31,299 - INFO - Procesados 10/210 productos
+2025-10-13 20:45:33,045 - INFO - Procesados 20/210 productos
+2025-10-13 20:45:34,758 - INFO - Procesados 30/210 productos
+2025-10-13 20:45:36,640 - INFO - Procesados 40/210 productos
+2025-10-13 20:45:38,371 - INFO - Procesados 50/210 productos
+2025-10-13 20:45:40,079 - INFO - Procesados 60/210 productos
+2025-10-13 20:45:41,776 - INFO - Procesados 70/210 productos
+2025-10-13 20:45:43,586 - INFO - Procesados 80/210 productos
+2025-10-13 20:45:45,232 - INFO - Procesados 90/210 productos
+2025-10-13 20:45:46,894 - INFO - Procesados 100/210 productos
+2025-10-13 20:45:48,599 - INFO - Procesados 110/210 productos
+2025-10-13 20:45:50,455 - INFO - Procesados 120/210 productos
+2025-10-13 20:45:52,500 - INFO - Procesados 130/210 productos
+2025-10-13 20:45:54,372 - INFO - Procesados 140/210 productos
+2025-10-13 20:45:56,103 - INFO - Procesados 150/210 productos
+2025-10-13 20:45:57,770 - INFO - Procesados 160/210 productos
+2025-10-13 20:45:59,611 - INFO - Procesados 170/210 productos
+2025-10-13 20:46:01,303 - INFO - Procesados 180/210 productos
+2025-10-13 20:46:02,960 - INFO - Procesados 190/210 productos
+2025-10-13 20:46:04,658 - INFO - Procesados 200/210 productos
+2025-10-13 20:46:06,448 - INFO - Procesados 210/210 productos
+2025-10-13 20:46:06,448 - INFO - Productos extraídos de Helados: 43
+2025-10-13 20:46:08,449 - INFO - Procesando categoría: Salsas y Aderezos
+2025-10-13 20:46:08,457 - INFO - Productos esperados: 128
+2025-10-13 20:46:08,458 - INFO - Accediendo a: https://colombina.com/co-es/product/category/salsas-y-conservas
+2025-10-13 20:46:12,191 - INFO - Haciendo scroll para cargar todos los productos...
+2025-10-13 20:46:14,221 - INFO - Scroll completado
+2025-10-13 20:46:14,270 - INFO - Usando selector '[class*="product"]': 237 elementos
+2025-10-13 20:46:14,270 - INFO - Extrayendo datos de 237 productos...
+2025-10-13 20:46:16,323 - INFO - Procesados 10/237 productos
+2025-10-13 20:46:18,164 - INFO - Procesados 20/237 productos
+2025-10-13 20:46:19,804 - INFO - Procesados 30/237 productos
+2025-10-13 20:46:21,885 - INFO - Procesados 40/237 productos
+2025-10-13 20:46:23,787 - INFO - Procesados 50/237 productos
+2025-10-13 20:46:25,599 - INFO - Procesados 60/237 productos
+2025-10-13 20:46:27,324 - INFO - Procesados 70/237 productos
+2025-10-13 20:46:29,190 - INFO - Procesados 80/237 productos
+2025-10-13 20:46:30,910 - INFO - Procesados 90/237 productos
+2025-10-13 20:46:32,657 - INFO - Procesados 100/237 productos
+2025-10-13 20:46:34,422 - INFO - Procesados 110/237 productos
+2025-10-13 20:46:36,110 - INFO - Procesados 120/237 productos
+2025-10-13 20:46:37,893 - INFO - Procesados 130/237 productos
+2025-10-13 20:46:39,665 - INFO - Procesados 140/237 productos
+2025-10-13 20:46:41,397 - INFO - Procesados 150/237 productos
+2025-10-13 20:46:43,157 - INFO - Procesados 160/237 productos
+2025-10-13 20:46:44,843 - INFO - Procesados 170/237 productos
+2025-10-13 20:46:46,538 - INFO - Procesados 180/237 productos
+2025-10-13 20:46:48,189 - INFO - Procesados 190/237 productos
+2025-10-13 20:46:49,889 - INFO - Procesados 200/237 productos
+2025-10-13 20:46:51,829 - INFO - Procesados 210/237 productos
+2025-10-13 20:46:53,679 - INFO - Procesados 220/237 productos
+2025-10-13 20:46:55,342 - INFO - Procesados 230/237 productos
+2025-10-13 20:46:56,569 - INFO - Productos extraídos de Salsas y Aderezos: 43
+2025-10-13 20:46:58,579 - INFO - Procesando categoría: Snacks
+2025-10-13 20:46:58,580 - INFO - Productos esperados: 9
+2025-10-13 20:46:58,580 - INFO - Accediendo a: https://colombina.com/co-es/product/category/snacks
+2025-10-13 20:47:01,658 - INFO - Haciendo scroll para cargar todos los productos...
+2025-10-13 20:47:03,730 - INFO - Scroll completado
+2025-10-13 20:47:03,751 - INFO - Usando selector '[class*="product"]': 81 elementos
+2025-10-13 20:47:03,784 - INFO - Extrayendo datos de 81 productos...
+2025-10-13 20:47:05,399 - INFO - Procesados 10/81 productos
+2025-10-13 20:47:07,192 - INFO - Procesados 20/81 productos
+2025-10-13 20:47:08,891 - INFO - Procesados 30/81 productos
+2025-10-13 20:47:11,472 - INFO - Procesados 40/81 productos
+2025-10-13 20:47:13,792 - INFO - Procesados 50/81 productos
+2025-10-13 20:47:16,012 - INFO - Procesados 60/81 productos
+2025-10-13 20:47:18,812 - INFO - Procesados 70/81 productos
+2025-10-13 20:47:21,045 - INFO - Procesados 80/81 productos
+2025-10-13 20:47:21,269 - INFO - Productos extraídos de Snacks: 20
+2025-10-13 20:47:23,271 - INFO - Procesando categoría: Temporada
+2025-10-13 20:47:23,271 - INFO - Productos esperados: 45
+2025-10-13 20:47:23,271 - INFO - Accediendo a: https://colombina.com/co-es/product/category/temporada
+2025-10-13 20:47:27,184 - INFO - Haciendo scroll para cargar todos los productos...
+2025-10-13 20:47:29,207 - INFO - Scroll completado
+2025-10-13 20:47:29,243 - INFO - Usando selector '[class*="product"]': 199 elementos
+2025-10-13 20:47:29,243 - INFO - Extrayendo datos de 199 productos...
+2025-10-13 20:47:31,059 - INFO - Procesados 10/199 productos
+2025-10-13 20:47:32,872 - INFO - Procesados 20/199 productos
+2025-10-13 20:47:34,521 - INFO - Procesados 30/199 productos
+2025-10-13 20:47:36,376 - INFO - Procesados 40/199 productos
+2025-10-13 20:47:38,230 - INFO - Procesados 50/199 productos
+2025-10-13 20:47:39,991 - INFO - Procesados 60/199 productos
+2025-10-13 20:47:41,734 - INFO - Procesados 70/199 productos
+2025-10-13 20:47:43,429 - INFO - Procesados 80/199 productos
+2025-10-13 20:47:45,083 - INFO - Procesados 90/199 productos
+2025-10-13 20:47:46,911 - INFO - Procesados 100/199 productos
+2025-10-13 20:47:48,750 - INFO - Procesados 110/199 productos
+2025-10-13 20:47:50,703 - INFO - Procesados 120/199 productos
+2025-10-13 20:47:52,661 - INFO - Procesados 130/199 productos
+2025-10-13 20:47:54,456 - INFO - Procesados 140/199 productos
+2025-10-13 20:47:56,168 - INFO - Procesados 150/199 productos
+2025-10-13 20:47:57,856 - INFO - Procesados 160/199 productos
+2025-10-13 20:47:59,742 - INFO - Procesados 170/199 productos
+2025-10-13 20:48:01,788 - INFO - Procesados 180/199 productos
+2025-10-13 20:48:03,474 - INFO - Procesados 190/199 productos
+2025-10-13 20:48:05,019 - INFO - Productos extraídos de Temporada: 43
+2025-10-13 20:48:07,022 - INFO - SCRAPING COMPLETADO: 362 productos extraídos
+2025-10-13 20:48:07,208 - INFO - CSV guardado: complete_products_extraction\colombina_productos_completos_20251013_204807.csv
+2025-10-13 20:48:07,208 - INFO - Total productos: 362
+2025-10-13 20:48:08,075 - INFO - Excel guardado: complete_products_extraction\colombina_productos_completos_20251013_204807.xlsx
+2025-10-13 20:48:08,083 - INFO - JSON guardado: complete_products_extraction\colombina_productos_completos_20251013_204807.json
+2025-10-13 20:48:08,093 - INFO - Reporte guardado: complete_products_extraction\reporte_final.md
+2025-10-13 20:48:10,993 - INFO - Driver cerrado
